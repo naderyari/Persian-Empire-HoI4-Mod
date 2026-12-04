@@ -354,6 +354,33 @@ set_popularities = {
 }
 
 ##########################################
+### PERSIAN EMPIRE MOD: NAVY
+##########################################
+
+create_equipment_variant = {
+	name = "Babr Class"					# Babr, Palang: 950 t sloops built by Cantiere Navale di Palermo, 1931-1932
+	type = destroyer_1
+	upgrades = {
+		ship_gun_upgrade = 1
+		destroyer_engine_upgrade = 1
+	}
+}
+create_equipment_variant = {
+	name = "Karkas Class"				# Simorgh, Karkas, Shahrokh, Shahbaz: 350 t patrol gunboats, 1931-1932
+	type = destroyer_1
+	upgrades = {
+		ship_ASW_upgrade = 1
+	}
+}
+set_naval_oob = "PER_1936_naval_legacy"
+
+set_technology = {
+	early_destroyer = 1
+	tech_recon = 1
+	tech_engineers = 1
+}
+
+##########################################
 ### PERSIAN EMPIRE MOD: COMMANDERS
 ##########################################
 

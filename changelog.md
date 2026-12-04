@@ -1,3 +1,13 @@
+# 0.0.6
+
+### Imperial Armed Forces
+
+- Rebuild the 1936 army: 20 formations in eight historical templates (about 85,000 men) instead of six generic divisions
+- Add 16 commanders missing from vanilla: 11 army, 3 air force, 2 navy, with portraits for nine of them
+- Air force: about 80 aircraft in regiments at Tehran, Mashhad and Tabriz instead of 120 at Tehran only; airbases at Tabriz and Mashhad
+- Navy: first Iranian naval OOB with the 1932 Italian-built fleet (sloops Babr and Palang, gunboats Simorgh, Karkas, Shahrokh, Shahbaz) based at Khorramshahr and Bushehr
+- Add the "Imperial Armed Forces" category with 19 decisions: officer and war colleges, Czechoslovak rifles and tanks, the Tehran arsenal, conscription, tribal levies, a mechanized brigade, flight school, regional airfields, Hawker and German aircraft purchases, the Shahbaz aircraft factory, naval academy, Khorramshahr and Bandar Shahpur bases, Italian sloops, Caspian flotilla and coastal batteries
+
 # 0.0.5
 
 ### Government

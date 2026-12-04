@@ -1,0 +1,31 @@
+
+air_wings = {
+	### Niru-ye Havayi-ye Shahanshahi (Imperial Iranian Air Force), January 1936 ###
+
+	266 = {
+		# 1st Fighter Regiment -- Hawker Fury
+		fighter_equipment_0 = {
+			owner = "PER"
+			amount = 24
+		}
+		# 1st Army Cooperation Regiment -- Hawker Audax
+		CAS_equipment_1 = {
+			owner = "PER"
+			amount = 30
+		}
+	}
+
+	416 = {
+		CAS_equipment_1 = {
+			owner = "PER"
+			amount = 12
+		}
+	}
+
+	1000 = {
+		CAS_equipment_1 = {
+			owner = "PER"
+			amount = 12
+		}
+	}
+}

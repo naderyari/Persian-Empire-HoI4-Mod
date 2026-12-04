@@ -188,6 +188,49 @@ Nine policies in the "Premier's Policies" category, each gated on a specific pre
 
 ---
 
+## 8. Imperial Armed Forces (v0.0.6)
+
+### Army, January 1936
+About 85,000 men in 20 formations (`history/units/PER_1936.txt`):
+- **Tehran**: Imperial Guard, 1st and 2nd Central Divisions, Tehran Cavalry Brigade, Amniyeh
+- **Regional divisions**: Northwest (Tabriz), East (Mashhad), South (Shiraz), West (Kermanshah)
+- **Frontier divisions**: Ardabil, Torbat, Gorgan
+- **Independent brigades**: Rezaiyeh, Khuzestan, Lorestan, Kerman, Gilan, Kurdistan cavalry
+- **Baluchistan Camel Corps** (`camelry`) and Amniyeh of Isfahan
+
+### Air force
+Imperial Iranian Air Force at Qal'eh Morghi (Tehran), Mashhad and Tabriz: 24 Hawker Fury fighters and 54 Audax/Hind army-cooperation aircraft.
+
+### Navy
+Southern Fleet at Khorramshahr: sloops *Babr* and *Palang* ("Babr Class"), gunboats *Simorgh*, *Karkas*, *Shahrokh* and *Shahbaz* ("Karkas Class") at Bushehr. The Caspian is a lake in game, so the Caspian flotilla is a national spirit.
+
+### Commanders (`common/characters/PER_commanders.txt`)
+| Commander | Role | Notes |
+| --- | --- | --- |
+| Amanollah Jahanbani | Field marshal, army chief | Pacifier of Baluchistan |
+| Mohammad Shahbakhti | General | Azerbaijan and Lorestan |
+| Morteza Yazdanpanah | General, high command | Central Division |
+| Mohammad Nakhjavan | General, army chief | Chief of staff |
+| Farajollah Aghevli | General | Gendarmerie officer |
+| Abdollah Hedayat | General, theorist | Saint-Cyr graduate |
+| Abdolhossein Hejazi | General | Later Ground Forces commander |
+| Ezzatollah Zarghami | General | Cavalry officer |
+| Ali Riazi | General | War Minister after 1941 |
+| Habibollah Shaybani | General, high command | Former chief of staff |
+| Karim Buzarjomehri | High command | Army logistics |
+| Ahmad Khosravani | Air chief | Air Force commander 1936-41 |
+| Hedayatollah Gilanshah | Air high command | Fighter pilot |
+| Nasrollah Naqdi | Air high command | Chief of the Air Staff |
+| Gholamhossein Bayandor | Admiral | Later Navy commander |
+| Yadollah Bayandor | Admiral | Gunboat flotilla |
+
+### Decisions (`common/decisions/PER_military.txt`)
+- **Army**: Officers' College → War College, Czechoslovak rifles → tanks → Tehran Mechanized Brigade, Tehran Arsenal, Universal Conscription, Tribal Levies
+- **Air**: Flight School → Hawker Fury IIs / Shahbaz aircraft factory, Regional Airfields, Hawker Hinds, German aircraft
+- **Navy**: Naval Academy → Italian sloops, Khorramshahr expansion (dockyard), Bandar Shahpur base, Caspian Flotilla, Gulf coastal batteries
+
+---
+
 ## Code Generation
 
 Two Python generators produce the systems from data tables:

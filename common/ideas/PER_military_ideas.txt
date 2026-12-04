@@ -1,0 +1,111 @@
+﻿ideas = {
+
+	country = {
+
+		PER_military_academy_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = professional_officer_corps_spirit
+			removal_cost = -1
+			modifier = {
+				experience_gain_army = 0.05
+				army_leader_start_level = 1
+			}
+		}
+
+		PER_war_college_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = general_staff
+			removal_cost = -1
+			modifier = {
+				experience_gain_army = 0.08
+				army_leader_start_level = 1
+				planning_speed = 0.1
+			}
+		}
+
+		PER_universal_conscription_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = generic_manpower_bonus
+			removal_cost = -1
+			modifier = {
+				conscription = 0.01
+				stability_factor = -0.03
+			}
+		}
+
+		PER_tribal_levies_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = generic_manpower_bonus
+			removal_cost = -1
+			modifier = {
+				conscription = 0.005
+				army_org_factor = -0.05
+			}
+		}
+
+		PER_flight_school_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = generic_air_bonus
+			removal_cost = -1
+			modifier = {
+				experience_gain_air = 0.1
+				air_ace_generation_chance_factor = 0.1
+			}
+		}
+
+		PER_naval_academy_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = best_of_the_best_naval_academy_spirit
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy = 0.1
+				navy_org_factor = 0.05
+			}
+		}
+
+		PER_caspian_flotilla_idea = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = PHI_philippine_naval_patrol
+			removal_cost = -1
+			modifier = {
+				experience_gain_navy = 0.05
+				navy_org_factor = 0.05
+			}
+		}
+	}
+}
