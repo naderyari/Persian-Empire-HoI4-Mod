@@ -1,0 +1,63 @@
+﻿l_english:
+
+ PER_oil_and_mines_category: "Oil and Mines"
+ PER_administration_category: "Imperial Administration"
+
+ PER_expand_masjed_soleyman: "Expand the Masjed Soleyman Field"
+ PER_expand_masjed_soleyman_desc: "The first commercially drilled field in the Middle East still supplies most of our crude. New wells and pumping stations can raise output."
+
+ PER_naft_shah_field: "Develop the Naft Shah Field"
+ PER_naft_shah_field_desc: "Geologists report a promising structure near Kermanshah. A small refinery and a pipeline connection would bring the field into production."
+
+ PER_abadan_refinery: "Expand the Abadan Refinery"
+ PER_abadan_refinery_desc: "Abadan is already the largest refinery in the world. Another distillation unit would raise throughput and employ thousands."
+
+ PER_gachsaran_field: "Open the Gachsaran Field"
+ PER_gachsaran_field_desc: "The Gachsaran structure in Kuhgiluyeh has been surveyed and capped. Drilling it would add a second major field to our production."
+
+ PER_aghajari_field: "Develop the Aghajari Field"
+ PER_aghajari_field_desc: "Aghajari is the largest of the new structures. Bringing it online requires pipelines to Abadan and modern drilling equipment."
+
+ PER_kerman_iron_mines: "Open the Kerman Iron Mines"
+ PER_kerman_iron_mines_desc: "Iron ore deposits near Kerman can feed a domestic steel industry instead of exporting raw ore."
+
+ PER_bafq_mines: "Develop the Bafq Deposits"
+ PER_bafq_mines_desc: "The Bafq district holds iron, lead and rare earths. Systematic mining would make Yazd and Kerman the centre of Iranian metallurgy."
+
+ PER_sabzevar_chromite: "Mine Khorasan Chromite"
+ PER_sabzevar_chromite_desc: "Chromite outcrops near Sabzevar and Faryab are already worked by hand. Modern mining would supply our own armaments industry and export markets."
+
+ PER_angouran_mine: "Work the Angouran Mine"
+ PER_angouran_mine_desc: "The lead and zinc ores of Angouran near Zanjan are among the richest in Asia. A smelter would turn them into industrial metals."
+
+ PER_tabas_coal: "Exploit Tabas Coal"
+ PER_tabas_coal_desc: "The Tabas coalfield can fuel railways and factories across the eastern provinces."
+
+ PER_sarcheshmeh_copper: "Develop Sarcheshmeh Copper"
+ PER_sarcheshmeh_copper_desc: "Ancient workings at Sarcheshmeh sit on one of the largest copper porphyries in the world. Modern machinery can finally reach the ore body."
+
+ PER_expand_masjed_soleyman_tt: "§Y+4 oil§! in Khuzestan"
+ PER_naft_shah_field_tt: "§Y+4 oil§! in Kermanshah"
+ PER_abadan_refinery_tt: "§Y+1 civilian factory§!, §Y+2 building slots§! and §Y+2 oil§! in Khuzestan"
+ PER_gachsaran_field_tt: "§Y+8 oil§! in Fars"
+ PER_aghajari_field_tt: "§Y+10 oil§! in Khuzestan"
+ PER_kerman_iron_mines_tt: "§Y+4 steel§! in Kerman"
+ PER_bafq_mines_tt: "§Y+3 steel§! in Yazd and §Y+2 steel§! in Kerman"
+ PER_sabzevar_chromite_tt: "§Y+3 chromium§! in Khorasan"
+ PER_angouran_mine_tt: "§Y+2 steel§! in Zanjan"
+ PER_tabas_coal_tt: "§Y+1 civilian factory§! and §Y+2 building slots§! in South Khorasan"
+ PER_sarcheshmeh_copper_tt: "§Y+2 steel§! and §Y+1 building slot§! in Kerman"
+
+ PER_administrative_reform_1316: "The Ten-Ostan Reform"
+ PER_administrative_reform_1316_desc: "The law of 16 Aban 1316 replaces the old eyalats and velayats with numbered ostans, each administered by a governor answerable to Tehran."
+ PER_administrative_reform_1316_tt: "§YTen-Ostan Reform§! national spirit: §G+5%§! political power, §G+5%§! stability, §G+2%§! research speed, §G+5%§! construction speed"
+
+ PER_provincial_councils: "Establish Provincial Councils"
+ PER_provincial_councils_desc: "Provincial and county councils give the new ostans a civilian administration and tie the countryside to the capital."
+ PER_provincial_councils_tt: "§YProvincial Councils§! national spirit: §G+3%§! stability, §G+3%§! resources, §G+2%§! conscription"
+
+ PER_ten_ostan_reform: "Ten-Ostan Reform"
+ PER_ten_ostan_reform_desc: "The country is organised into ten numbered ostans with uniform governors, courts and tax offices."
+
+ PER_provincial_councils_idea: "Provincial Councils"
+ PER_provincial_councils_idea_desc: "Elected provincial and county councils administer local affairs under the supervision of the Ministry of the Interior."

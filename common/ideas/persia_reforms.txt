@@ -1,0 +1,46 @@
+ideas = {
+
+	country = {
+
+		PER_ten_ostan_reform = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+				research_speed_factor = 0.02
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+		PER_provincial_councils_idea = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				local_resources_factor = 0.03
+				conscription_factor = 0.02
+			}
+		}
+	}
+}
