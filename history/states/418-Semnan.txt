@@ -1,4 +1,4 @@
-﻿
+
 state={
 	id=418
 	name="STATE_418"
@@ -17,7 +17,7 @@ state={
 	}
 
 	provinces={
-		8093 12748 12818
+		8093 12748 12818 12704 10873
 	}
 
 	local_supplies=0.0 

@@ -1,9 +1,12 @@
-﻿
+
 state={
-	id=1107
-	name="STATE_1107"
-	manpower = 290000
-	state_category = pastoral
+	id=1084
+	name="STATE_1084"
+	manpower = 430000
+	resources={
+		steel=2
+	}
+	state_category = rural
 
 	history={
 		owner = PER
@@ -11,16 +14,13 @@ state={
 			infrastructure = 1
 		}
 		victory_points = {
-			4959 1
-		}
-		victory_points = {
-			13312 1
+			4553 2
 		}
 		add_core_of = PER
 	}
 
 	provinces={
-		4959 13312
+		4553 10523 2071
 	}
 
 	local_supplies=0.0 

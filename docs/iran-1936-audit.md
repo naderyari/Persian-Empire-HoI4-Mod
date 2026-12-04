@@ -29,14 +29,14 @@ the AIOC concession running Abadan.
 
 | Problem | Correction |
 | --- | --- |
-| State 266 "Tehran" also contained Chalus, Sari and Astarabad | Split into 266 Tehran, 1100 Mazandaran, 1101 Astarabad |
-| State 420 "Gilan" also contained Karaj, Zanjan and Ardabil | Split into 420 Gilan, 1102 Zanjan, 1103 Ardabil |
-| State 1001 "Kurdistan" also contained Kermanshah | Split into 1001 Kurdistan and 1104 Kermanshah |
-| State 421 "Ilam" also contained Khorramabad | Split into 421 Ilam and 1105 Lorestan |
-| State 417 "Hamadan" also contained Arak, Qom and Mahallat | Split into 417 Hamadan, 1111 Arak, 1109 Qom |
+| State 266 "Tehran" also contained Chalus, Sari and Astarabad | Split into 266 Tehran, 1082 Mazandaran, 1083 Astarabad |
+| State 420 "Gilan" also contained Karaj, Zanjan and Ardabil | Split into 420 Gilan, 1084 Zanjan, 1085 Ardabil |
+| State 1001 "Kurdistan" also contained Kermanshah | Split into 1001 Kurdistan and 1086 Kermanshah |
+| State 421 "Ilam" also contained Khorramabad | Split into 421 Ilam and 1087 Lorestan |
+| State 417 "Hamadan" also contained Arak, Qom and Mahallat | Split into 417 Hamadan, 1093 Arak, 1091 Qom |
 | State 411 "Isfahan" also contained Yasuj (Kuhgiluyeh) | Yasuj moved to Fars |
-| State 412 "Fars" also contained Bushehr, Lar and Bandar Abbas | Split into 412 Fars, 1106 Bushehr, 1107 Laristan |
-| State 410 "Sistan" mixed Sistan and Baluchistan | 410 Baluchistan + 1108 Sistan |
+| State 412 "Fars" also contained Bushehr, Lar and Bandar Abbas | Split into 412 Fars, 1088 Bushehr, 1089 Laristan |
+| State 410 "Sistan" mixed Sistan and Baluchistan | 410 Baluchistan + 1090 Sistan |
 | Kerman and South Khorasan used `wasteland` (0 slots) | Changed to `rural`; real desert provinces kept low value |
 | Oil was placed in Isfahan (12) and spread over Fars | Oil concentrated in Khuzestan (34) and Naft Shah/Kermanshah (6) |
 | Tehran manpower was 3.45M for a city of ~500k | Rebalanced to 1936 population estimates; national total ~15.4M |

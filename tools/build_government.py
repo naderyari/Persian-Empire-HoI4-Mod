@@ -343,31 +343,17 @@ def decision(ident, icon, cost, available, effect, tooltip=None):
     lines += [f"\t\t\t{line}" for line in available]
     lines += ["\t\t}", "", "\t\tcomplete_effect = {"]
     lines += [f"\t\t\t{line}" for line in effect]
-    lines += ["\t\t}"]
     if tooltip:
-        lines += ["", f"\t\tcustom_effect_tooltip = {tooltip}"]
+        lines += [f"\t\t\tcustom_effect_tooltip = {tooltip}"]
+    lines += ["\t\t}"]
     lines += ["", "\t\tai_will_do = {", "\t\t\tfactor = 1", "\t\t}", "\t}"]
     return "\n".join(lines)
 
 
 def category(ident, picture, decisions):
-    head = [
-        f"{ident} = {{",
-        "\ticon = GFX_decision_category_generic_political_actions",
-        "\tpriority = 50",
-        f"\tpicture = {picture}",
-        "\tvisible_when_empty = yes",
-        "",
-        "\tallowed = {",
-        "\t\toriginal_tag = PER",
-        "\t}",
-        "",
-        "\tvisible = {",
-        "\t\talways = yes",
-        "\t}",
-        "",
-    ]
-    return "\n".join(head + decisions + ["}", ""])
+    """Decisions grouped under a category declared in
+    common/decisions/categories/PER_persian_empire_categories.txt."""
+    return "\n".join([f"{ident} = {{", ""] + decisions + ["}", ""])
 
 
 def emit_decisions():
@@ -424,7 +410,7 @@ def emit_decisions():
             effect += ["remove_ideas = PER_anglo_iranian_oil_ns",
                        "413 = { add_resource = { type = oil amount = 10 } }"]
         policies.append(decision(
-            f"PER_policy_{token}", "GFX_decision_generic_political_discourse", cost,
+            f"PER_enact_{token}", "GFX_decision_generic_political_discourse", cost,
             [f"has_idea = PER_pm_{owner}", f"date > {date}",
              f"NOT = {{ has_idea = {idea} }}"], effect))
 
@@ -461,6 +447,9 @@ def emit_gfx():
         ]
     lines += ["}", ""]
     return "\n".join(lines)
+
+
+PM_NAMES = {p[0]: p[1] for p in PMS}
 
 
 def emit_loc():
@@ -502,8 +491,8 @@ def emit_loc():
     ]
     for token, owner, date, cost, idea, mods, title in POLICIES:
         lines += [f' {idea}: "{title}"', f' {idea}_desc: "{title}."',
-                  f' PER_policy_{token}: "{title}"',
-                  f' PER_policy_{token}_desc: "A policy available to the cabinet of {owner.title()}."']
+                  f' PER_enact_{token}: "{title}"',
+                  f' PER_enact_{token}_desc: "A policy available to the cabinet of {PM_NAMES[owner]}."']
     return "\n".join(lines) + "\n"
 
 
@@ -513,13 +502,13 @@ def main():
                       "gfx/interface/ideas"):
         (ROOT / directory).mkdir(parents=True, exist_ok=True)
     (ROOT / "common" / "ideas" / "PER_government_ideas.txt").write_text(
-        emit_ideas(), encoding="utf-8-sig", newline="\n")
+        emit_ideas(), encoding="utf-8", newline="\n")
     (ROOT / "common" / "decisions" / "PER_government.txt").write_text(
-        emit_decisions(), encoding="utf-8-sig", newline="\n")
+        emit_decisions(), encoding="utf-8", newline="\n")
     (ROOT / "common" / "scripted_effects" / "PER_government_effects.txt").write_text(
-        emit_scripted_effects(), encoding="utf-8-sig", newline="\n")
+        emit_scripted_effects(), encoding="utf-8", newline="\n")
     (ROOT / "interface" / "PER_portraits.gfx").write_text(
-        emit_gfx(), encoding="utf-8-sig", newline="\n")
+        emit_gfx(), encoding="utf-8", newline="\n")
     (ROOT / "localisation" / "english" / "zzz_persian_empire_government_l_english.yml").write_text(
         emit_loc(), encoding="utf-8", newline="\n")
 

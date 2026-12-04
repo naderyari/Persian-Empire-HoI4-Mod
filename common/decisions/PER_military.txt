@@ -1,20 +1,4 @@
-﻿PER_military_category = {
-	icon = GFX_decision_category_army_reform
-	priority = 46
-	picture = GFX_decision_cat_picture_naval_treaties
-	visible_when_empty = yes
-
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
-
-	##############
-	### ARMY ###
-	##############
+PER_military_category = {
 
 	PER_expand_officer_academy = {
 		icon = GFX_decision_generic_military
@@ -93,7 +77,7 @@
 		}
 	}
 
-	PER_czech_tanks = {
+	PER_order_czech_tanks = {
 		icon = GFX_decision_generic_tank
 		cost = 75
 		fire_only_once = yes
@@ -141,7 +125,7 @@
 		fire_only_once = yes
 
 		available = {
-			has_decision = PER_czech_tanks
+			has_decision = PER_order_czech_tanks
 			has_tech = tech_trucks
 		}
 
@@ -234,10 +218,6 @@
 			factor = 1
 		}
 	}
-
-	#################
-	### AIR FORCE ###
-	#################
 
 	PER_flight_school = {
 		icon = GFX_decision_generic_air
@@ -436,10 +416,6 @@
 		}
 	}
 
-	############
-	### NAVY ###
-	############
-
 	PER_naval_academy = {
 		icon = GFX_decision_generic_naval
 		cost = 50
@@ -566,9 +542,8 @@
 
 		complete_effect = {
 			add_ideas = PER_caspian_flotilla_idea
+			custom_effect_tooltip = PER_caspian_flotilla_tt
 		}
-
-		custom_effect_tooltip = PER_caspian_flotilla_tt
 
 		ai_will_do = {
 			factor = 1
@@ -593,7 +568,7 @@
 					instant_build = yes
 				}
 			}
-			414 = {
+			1089 = {
 				add_building_construction = {
 					type = coastal_bunker
 					level = 2
@@ -601,7 +576,7 @@
 					instant_build = yes
 				}
 			}
-			1106 = {
+			1088 = {
 				add_building_construction = {
 					type = coastal_bunker
 					level = 1
@@ -616,3 +591,4 @@
 		}
 	}
 }
+
