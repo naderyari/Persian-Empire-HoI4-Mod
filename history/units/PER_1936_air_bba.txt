@@ -1,0 +1,44 @@
+
+air_wings = {
+	### Niru-ye Havayi-ye Shahanshahi (Imperial Iranian Air Force), January 1936 ###
+	### About 150 aircraft: British Hawker types, Soviet R-1s retired, German Junkers trainers ###
+
+	### Qal'eh Morghi, Tehran: Air Force HQ ###
+	266 = {
+		# 1st Fighter Regiment -- Hawker Fury
+		small_plane_airframe_0 = {
+			owner = "PER"
+			amount = 24
+			creator = "ENG"
+			version_name = "Hawker Fury"
+		}
+		# 1st Army Cooperation Regiment -- Hawker Audax
+		small_plane_cas_airframe_0 = {
+			owner = "PER"
+			amount = 30
+			creator = "ENG"
+			version_name = "Fairey Gordon"
+		}
+	}
+
+	### Mashhad ###
+	416 = {
+		# 2nd Army Cooperation Regiment -- Hawker Hind
+		small_plane_cas_airframe_0 = {
+			owner = "PER"
+			amount = 12
+			creator = "ENG"
+			version_name = "Fairey Gordon"
+		}
+	}
+
+	### Tabriz ###
+	1000 = {
+		small_plane_cas_airframe_0 = {
+			owner = "PER"
+			amount = 12
+			creator = "ENG"
+			version_name = "Fairey Gordon"
+		}
+	}
+}

@@ -1,0 +1,618 @@
+﻿PER_military_category = {
+	icon = GFX_decision_category_army_reform
+	priority = 46
+	picture = GFX_decision_cat_picture_naval_treaties
+	visible_when_empty = yes
+
+	allowed = {
+		original_tag = PER
+	}
+
+	visible = {
+		always = yes
+	}
+
+	##############
+	### ARMY ###
+	##############
+
+	PER_expand_officer_academy = {
+		icon = GFX_decision_generic_military
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1936.1.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_military_academy_idea
+			army_experience = 10
+		}
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	PER_war_college = {
+		icon = GFX_decision_generic_military
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1937.1.1
+			has_idea = PER_military_academy_idea
+		}
+
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = PER_military_academy_idea
+				add_idea = PER_war_college_idea
+			}
+			army_experience = 15
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_buy_czech_arms = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1936.6.1
+			country_exists = CZE
+			CZE = { has_war = no }
+		}
+
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 6000
+				producer = CZE
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 200
+				producer = CZE
+			}
+			CZE = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = medium_increase
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	PER_czech_tanks = {
+		icon = GFX_decision_generic_tank
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1937.6.1
+			country_exists = CZE
+			CZE = { has_war = no }
+			has_decision = PER_buy_czech_arms
+		}
+
+		complete_effect = {
+			if = {
+				limit = { has_dlc = "No Step Back" }
+				add_equipment_to_stockpile = {
+					type = light_tank_chassis_0
+					amount = 50
+					producer = CZE
+					variant_name = "AH-IV"
+				}
+				set_technology = {
+					gwtank_chassis = 1
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = light_tank_equipment_1
+					amount = 50
+					producer = CZE
+				}
+				set_technology = {
+					gwtank = 1
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_mechanized_brigade = {
+		icon = GFX_decision_generic_tank
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			has_decision = PER_czech_tanks
+			has_tech = tech_trucks
+		}
+
+		complete_effect = {
+			division_template = {
+				name = "Tip-e Mekanize"
+				division_names_group = PER_ARM_01
+				regiments = {
+					light_armor = { x = 0 y = 0 }
+					light_armor = { x = 0 y = 1 }
+					motorized = { x = 1 y = 0 }
+					motorized = { x = 1 y = 1 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+			army_experience = 10
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_tehran_arsenal = {
+		icon = GFX_decision_generic_factory
+		cost = 100
+		fire_only_once = yes
+
+		available = {
+			date > 1937.1.1
+			266 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			266 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	PER_conscription_law = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			has_stability > 0.5
+		}
+
+		complete_effect = {
+			add_ideas = PER_universal_conscription_idea
+			add_stability = -0.05
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_tribal_levies = {
+		icon = GFX_decision_generic_civil_support
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			OR = {
+				has_war = yes
+				threat > 0.3
+			}
+		}
+
+		complete_effect = {
+			add_ideas = PER_tribal_levies_idea
+			add_manpower = 15000
+			add_stability = -0.03
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	#################
+	### AIR FORCE ###
+	#################
+
+	PER_flight_school = {
+		icon = GFX_decision_generic_air
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1936.1.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_flight_school_idea
+			air_experience = 15
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_regional_airfields = {
+		icon = GFX_decision_generic_air
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1936.9.1
+		}
+
+		complete_effect = {
+			416 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			1000 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			413 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			412 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_buy_hawker_hinds = {
+		icon = GFX_decision_generic_air
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1937.6.1
+			country_exists = ENG
+			ENG = { NOT = { has_war_with = ROOT } }
+		}
+
+		complete_effect = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_cas_airframe_0
+					amount = 35
+					producer = ENG
+					variant_name = "Fairey Gordon"
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = CAS_equipment_1
+					amount = 35
+					producer = ENG
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_buy_hawker_fury_ii = {
+		icon = GFX_decision_generic_air
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1938.1.1
+			country_exists = ENG
+			ENG = { NOT = { has_war_with = ROOT } }
+			has_decision = PER_flight_school
+		}
+
+		complete_effect = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_0
+					amount = 24
+					producer = ENG
+					variant_name = "Hawker Fury"
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_0
+					amount = 24
+					producer = ENG
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_buy_german_aircraft = {
+		icon = GFX_decision_generic_air
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1938.6.1
+			country_exists = GER
+			GER = { NOT = { has_war_with = ROOT } }
+		}
+
+		complete_effect = {
+			set_technology = {
+				early_bomber = 1
+			}
+			GER = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = medium_increase
+				}
+			}
+			air_experience = 10
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_aircraft_factory_shahbaz = {
+		icon = GFX_decision_generic_factory
+		cost = 100
+		fire_only_once = yes
+
+		available = {
+			date > 1938.1.1
+			has_decision = PER_flight_school
+			num_of_civilian_factories > 7
+		}
+
+		complete_effect = {
+			266 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = PER_aircraft_factory_shahbaz
+				bonus = 0.5
+				uses = 1
+				category = air_equipment
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	############
+	### NAVY ###
+	############
+
+	PER_naval_academy = {
+		icon = GFX_decision_generic_naval
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1936.6.1
+			413 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			add_ideas = PER_naval_academy_idea
+			navy_experience = 15
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_expand_khorramshahr = {
+		icon = GFX_decision_generic_naval
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1936.9.1
+			413 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			413 = {
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					province = 5005
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_bandar_shahpur_base = {
+		icon = GFX_decision_generic_naval
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1938.1.1
+			413 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			413 = {
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					province = 5089
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_order_italian_sloops = {
+		icon = GFX_decision_generic_naval
+		cost = 100
+		fire_only_once = yes
+
+		available = {
+			date > 1937.1.1
+			country_exists = ITA
+			ITA = { NOT = { has_war_with = ROOT } }
+			has_decision = PER_naval_academy
+		}
+
+		complete_effect = {
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Babr Class"
+				creator = PER
+			}
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Babr Class"
+				creator = PER
+			}
+			ITA = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = medium_increase
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_caspian_flotilla = {
+		icon = GFX_decision_generic_naval
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1937.1.1
+			420 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			add_ideas = PER_caspian_flotilla_idea
+		}
+
+		custom_effect_tooltip = PER_caspian_flotilla_tt
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_coastal_batteries = {
+		icon = GFX_decision_generic_fortification
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1938.1.1
+		}
+
+		complete_effect = {
+			413 = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					province = 5005
+					instant_build = yes
+				}
+			}
+			414 = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					province = 7982
+					instant_build = yes
+				}
+			}
+			1106 = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					province = 12832
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

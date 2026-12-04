@@ -1,0 +1,25 @@
+
+units = {
+
+	######## NAVAL OOB ########
+	### Niru-ye Daryayi-ye Shahanshahi (Imperial Iranian Navy), January 1936 ###
+	### Founded 1932 with six Italian-built ships delivered at Naples ###
+	fleet = {
+		name = "Southern Fleet"
+		naval_base = 5005 # Khorramshahr
+		task_force = {
+			name = "Persian Gulf Squadron"
+			location = 5005 # Khorramshahr
+			ship = { name = "Babr" pride_of_the_fleet = yes definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Babr Class" } } }
+			ship = { name = "Palang" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Babr Class" } } }
+		}
+		task_force = {
+			name = "Gunboat Flotilla"
+			location = 12832 # Bushehr
+			ship = { name = "Simorgh" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Karkas Class" } } }
+			ship = { name = "Karkas" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Karkas Class" } } }
+			ship = { name = "Shahrokh" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Karkas Class" } } }
+			ship = { name = "Shahbaz" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Karkas Class" } } }
+		}
+	}
+}
