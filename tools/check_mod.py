@@ -97,11 +97,46 @@ def check_sprites():
         for sprite in re.findall(r"(?:picture|icon)\s*=\s*(GFX_[A-Za-z0-9_]+)", read(path)):
             if sprite not in sprites:
                 errors.append(f"missing sprite: {sprite} ({path.name})")
+    for path in mod_files("common/ideas/*.txt"):
+        for picture in re.findall(r"picture\s*=\s*([A-Za-z][A-Za-z0-9_]+)", read(path)):
+            if not picture.startswith("GFX_") and f"GFX_idea_{picture}" not in sprites:
+                errors.append(f"missing idea picture: GFX_idea_{picture} ({path.name})")
+    for path in mod_files("common/characters/*.txt"):
+        for sprite in re.findall(r"(?:large|small)\s*=\s*(GFX_[A-Za-z0-9_]+)", read(path)):
+            if sprite not in sprites:
+                errors.append(f"missing portrait: {sprite} ({path.name})")
+    return errors
+
+
+def check_characters():
+    errors = []
+    ours = set()
+    for path in mod_files("common/characters/*.txt"):
+        ours.update(re.findall(r"^\t(PER_[A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE))
+    vanilla = set()
+    for path in game_files("common/characters/*.txt"):
+        vanilla.update(re.findall(r"^\t([A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE))
+    for name in ours & vanilla:
+        errors.append(f"character overrides vanilla: {name}")
+    keys = loc_keys()
+    for name in ours - keys:
+        errors.append(f"missing character loc: {name}")
+    history = read(ROOT / "history" / "countries" / "PER - Persia.txt")
+    for name in re.findall(r"recruit_character\s*=\s*(PER_[A-Za-z0-9_]+)", history):
+        if name not in ours and name not in vanilla:
+            errors.append(f"recruit of unknown character: {name}")
+    ideas = set()
+    for path in mod_files("common/ideas/*.txt") + game_files("common/ideas/*.txt"):
+        ideas.update(re.findall(r"^\t\t([A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE))
+    for name in re.findall(r"add_ideas\s*=\s*(PER_[A-Za-z0-9_]+)", history):
+        if name not in ideas:
+            errors.append(f"history adds unknown idea: {name}")
     return errors
 
 
 def main():
-    errors = check_braces() + duplicate_ids() + check_loc() + check_sprites()
+    errors = (check_braces() + duplicate_ids() + check_loc() + check_sprites()
+              + check_characters())
     for error in errors:
         print(error)
     print(f"{len(errors)} problems")
