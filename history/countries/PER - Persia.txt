@@ -357,6 +357,6 @@ set_popularities = {
 ### PERSIAN EMPIRE MOD: STARTING GOVERNMENT
 ##########################################
 
-add_ideas = PER_pm_mahmoud_jam
+add_ideas = PER_pm_jam
 add_ideas = PER_crown_prince_mohammad_reza
 add_ideas = PER_min_finance_davar
