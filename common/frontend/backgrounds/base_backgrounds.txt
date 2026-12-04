@@ -1,0 +1,12 @@
+# Persian Empire main menu backgrounds. Overrides the vanilla file because
+# descriptor.mod replaces gfx/loadingscreens and only these images exist.
+
+load_1 = {}
+
+load_2 = {}
+
+load_3 = {}
+
+load_4 = {}
+
+load_5 = {}
