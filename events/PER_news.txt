@@ -1,0 +1,261 @@
+add_namespace = PER_news
+
+news_event = {
+	id = PER_news.1
+	title = PER_news.1.t
+	desc = PER_news.1.d
+	picture = GFX_report_event_PER_reza_shah_pahlavi
+
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.1.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.1.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.2
+	title = PER_news.2.t
+	desc = PER_news.2.d
+	picture = GFX_report_event_generic_train
+
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.2.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.2.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.3
+	title = PER_news.3.t
+	desc = PER_news.3.d
+	picture = GFX_news_event_generic_sign_treaty1
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.3.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.3.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.4
+	title = PER_news.4.t
+	desc = PER_news.4.d
+	picture = GFX_report_event_generic_parliament
+
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.4.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.4.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.5
+	title = PER_news.5.t
+	desc = PER_news.5.d
+	picture = GFX_report_event_generic_train
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.5.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.5.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.6
+	title = PER_news.6.t
+	desc = PER_news.6.d
+	picture = GFX_report_event_royal_parade
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.6.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.6.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.7
+	title = PER_news.7.t
+	desc = PER_news.7.d
+	picture = GFX_news_event_generic_read_write
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.7.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.7.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.8
+	title = PER_news.8.t
+	desc = PER_news.8.d
+	picture = GFX_news_event_SOV_invasion_iran
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.8.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.8.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.20
+	title = PER_news.20.t
+	desc = PER_news.20.d
+	picture = GFX_report_event_PER_mohammed_reza_shah
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.20.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.20.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.21
+	title = PER_news.21.t
+	desc = PER_news.21.d
+	picture = GFX_report_event_generic_parliament
+
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.21.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.21.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.22
+	title = PER_news.22.t
+	desc = PER_news.22.d
+	picture = GFX_news_event_generic_sign_treaty2
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.22.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.22.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.23
+	title = PER_news.23.t
+	desc = PER_news.23.d
+	picture = GFX_report_event_generic_train
+
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.23.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.23.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.50
+	title = PER_news.50.t
+	desc = PER_news.50.d
+	picture = GFX_news_event_election_vote
+
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.50.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.50.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}
+
+news_event = {
+	id = PER_news.51
+	title = PER_news.51.t
+	desc = PER_news.51.d
+	picture = GFX_report_event_generic_parliament
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = PER_news.51.a
+		trigger = { original_tag = PER }
+	}
+	option = {
+		name = PER_news.51.b
+		trigger = { NOT = { original_tag = PER } }
+	}
+}

@@ -1,0 +1,6 @@
+# Shown on every Iranian state: the number of deputies it elects
+PER_majles_constituency = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_city_construction
+	state_resources_factor = 0
+}

@@ -1,0 +1,69 @@
+PER_majles_passes_budget = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_budget > 68 }
+	}
+}
+
+PER_majles_passes_railway_tax = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_railway_tax > 68 }
+	}
+}
+
+PER_majles_passes_conscription = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_conscription > 68 }
+	}
+}
+
+PER_majles_passes_civil_code = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_civil_code > 68 }
+	}
+}
+
+PER_majles_passes_insurance = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_insurance > 68 }
+	}
+}
+
+PER_majles_passes_bank_charter = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_bank_charter > 68 }
+	}
+}
+
+PER_majles_passes_foreign_loan = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_80_tt
+		check_variable = { PER_majles_support_foreign_loan > 79 }
+	}
+}
+
+PER_majles_passes_concession = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_80_tt
+		check_variable = { PER_majles_support_concession > 79 }
+	}
+}
+
+PER_majles_passes_land_registration = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_land_registration > 68 }
+	}
+}
+
+PER_majles_passes_census = {
+	custom_trigger_tooltip = {
+		tooltip = PER_majles_majority_69_tt
+		check_variable = { PER_majles_support_census > 68 }
+	}
+}

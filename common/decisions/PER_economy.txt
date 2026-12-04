@@ -1,9 +1,62 @@
-PER_oil_and_mines_category = {
+PER_economy_category = {
+
+	PER_administrative_reform_1316 = {
+		icon = GFX_decision_generic_political_address
+		cost = 100
+		fire_only_once = yes
+
+		visible = {
+			date > 1937.5.6
+		}
+
+		available = {
+			date > 1937.11.6
+			has_stability > 0.4
+			NOT = { has_idea = PER_ten_ostan_reform }
+		}
+
+		complete_effect = {
+			add_ideas = PER_ten_ostan_reform
+			add_political_power = 25
+			set_country_flag = PER_administrative_reform_1316
+			PER_fire_news_4 = yes
+			custom_effect_tooltip = PER_administrative_reform_1316_tt
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_provincial_councils = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		available = {
+			has_country_flag = PER_administrative_reform_1316
+			has_stability > 0.5
+			NOT = { has_idea = PER_provincial_councils_idea }
+		}
+
+		complete_effect = {
+			add_ideas = PER_provincial_councils_idea
+			custom_effect_tooltip = PER_provincial_councils_tt
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
 
 	PER_expand_masjed_soleyman = {
 		icon = GFX_decision_generic_industry
 		cost = 40
 		fire_only_once = yes
+
+		visible = {
+			date > 1935.9.1
+		}
 
 		available = {
 			date > 1936.3.1
@@ -31,6 +84,10 @@ PER_oil_and_mines_category = {
 		cost = 50
 		fire_only_once = yes
 
+		visible = {
+			date > 1935.12.1
+		}
+
 		available = {
 			date > 1936.6.1
 			has_tech = excavation1
@@ -56,6 +113,10 @@ PER_oil_and_mines_category = {
 		icon = GFX_decision_generic_construction
 		cost = 75
 		fire_only_once = yes
+
+		visible = {
+			date > 1936.7.1
+		}
 
 		available = {
 			date > 1937.1.1
@@ -90,6 +151,10 @@ PER_oil_and_mines_category = {
 		cost = 75
 		fire_only_once = yes
 
+		visible = {
+			date > 1936.12.1
+		}
+
 		available = {
 			date > 1937.6.1
 			has_tech = excavation2
@@ -116,6 +181,10 @@ PER_oil_and_mines_category = {
 		cost = 100
 		fire_only_once = yes
 
+		visible = {
+			date > 1937.9.1
+		}
+
 		available = {
 			date > 1938.3.1
 			has_tech = excavation2
@@ -129,6 +198,7 @@ PER_oil_and_mines_category = {
 					amount = 10
 				}
 			}
+			PER_fire_news_23 = yes
 			custom_effect_tooltip = PER_aghajari_field_tt
 		}
 
@@ -141,6 +211,10 @@ PER_oil_and_mines_category = {
 		icon = GFX_decision_generic_industry
 		cost = 50
 		fire_only_once = yes
+
+		visible = {
+			date > 1936.7.1
+		}
 
 		available = {
 			date > 1937.1.1
@@ -167,6 +241,10 @@ PER_oil_and_mines_category = {
 		icon = GFX_decision_generic_industry
 		cost = 75
 		fire_only_once = yes
+
+		visible = {
+			date > 1938.7.1
+		}
 
 		available = {
 			date > 1939.1.1
@@ -200,6 +278,10 @@ PER_oil_and_mines_category = {
 		cost = 50
 		fire_only_once = yes
 
+		visible = {
+			date > 1936.3.1
+		}
+
 		available = {
 			date > 1936.9.1
 			has_tech = excavation1
@@ -226,6 +308,10 @@ PER_oil_and_mines_category = {
 		cost = 50
 		fire_only_once = yes
 
+		visible = {
+			date > 1937.7.1
+		}
+
 		available = {
 			date > 1938.1.1
 			has_tech = excavation2
@@ -251,6 +337,10 @@ PER_oil_and_mines_category = {
 		icon = GFX_decision_generic_construction
 		cost = 60
 		fire_only_once = yes
+
+		visible = {
+			date > 1937.12.1
+		}
 
 		available = {
 			date > 1938.6.1
@@ -280,6 +370,10 @@ PER_oil_and_mines_category = {
 		cost = 90
 		fire_only_once = yes
 
+		visible = {
+			date > 1939.7.1
+		}
+
 		available = {
 			date > 1940.1.1
 			has_tech = excavation3
@@ -302,4 +396,3 @@ PER_oil_and_mines_category = {
 		}
 	}
 }
-

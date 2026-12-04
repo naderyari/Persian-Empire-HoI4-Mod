@@ -133,7 +133,9 @@ def check_sprites():
         for path in list(base.glob("interface/**/*.gfx")) + list(base.glob("dlc/**/interface/*.gfx")):
             sprites.update(re.findall(r'name\s*=\s*"([^"]+)"', read(path)))
     errors = []
-    for path in mod_files("common/ideas/*.txt") + mod_files("common/decisions/*.txt"):
+    for path in (mod_files("common/ideas/*.txt") + mod_files("common/decisions/*.txt")
+                 + mod_files("common/decisions/categories/*.txt") + mod_files("events/*.txt")
+                 + mod_files("common/dynamic_modifiers/*.txt")):
         for sprite in re.findall(r"(?:picture|icon)\s*=\s*(GFX_[A-Za-z0-9_]+)", read(path)):
             if sprite not in sprites:
                 errors.append(f"missing sprite: {sprite} ({path.name})")
@@ -201,9 +203,36 @@ def check_decision_structure():
     return errors
 
 
+
+
+
+def check_references():
+    """Scripted effects/triggers used by the mod must be defined, and every
+    news event must have its localisation."""
+    errors = []
+    effects = set()
+    for path in mod_files("common/scripted_effects/*.txt") + game_files("common/scripted_effects/*.txt"):
+        effects.update(re.findall(r"^([A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE))
+    triggers = set()
+    for path in mod_files("common/scripted_triggers/*.txt") + game_files("common/scripted_triggers/*.txt"):
+        triggers.update(re.findall(r"^([A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE))
+    scripts = (mod_files("common/**/*.txt") + mod_files("events/*.txt")
+               + mod_files("history/countries/*.txt"))
+    for path in scripts:
+        text = read(path)
+        for name in set(re.findall(r"\b(PER_[A-Za-z0-9_]+)\s*=\s*yes", text)):
+            if name not in effects and name not in triggers:
+                errors.append(f"undefined scripted effect/trigger: {name} ({path.name})")
+        for event in set(re.findall(r"id\s*=\s*(PER_news\.\d+)", text)):
+            if event + ".t" not in loc_keys():
+                errors.append(f"missing news loc: {event} ({path.name})")
+    return errors
+
+
 def main():
     errors = (check_encoding() + check_braces() + duplicate_ids() + check_loc()
-              + check_sprites() + check_characters() + check_decision_structure())
+              + check_sprites() + check_characters() + check_decision_structure()
+              + check_references())
     for error in errors:
         print(error)
     print(f"{len(errors)} problems")

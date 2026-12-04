@@ -11,12 +11,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_ala"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_ala_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_alam"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_alam.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_alam_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_alam_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_alam"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_alam_small.dds"
  }
 
@@ -31,12 +41,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_ali_mansur"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_ali_mansur_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_amir_ahmadi"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_amir_ahmadi.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_amir_ahmadi_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_amir_ahmadi_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_amir_ahmadi"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_amir_ahmadi_small.dds"
  }
 
@@ -51,12 +71,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_badr"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_badr_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_bayat"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_bayat.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_bayat_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_bayat_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_bayat"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_bayat_small.dds"
  }
 
@@ -71,12 +101,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_davar"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_davar_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_fahimi"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_fahimi.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_fahimi_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_fahimi_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_fahimi"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_fahimi_small.dds"
  }
 
@@ -91,12 +131,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_foroughi"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_foroughi_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_forouhar"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_forouhar.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_forouhar_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_forouhar_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_forouhar"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_forouhar_small.dds"
  }
 
@@ -111,12 +161,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_hakimi"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_hakimi_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_hazhir"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_hazhir.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_hazhir_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_hazhir_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_hazhir"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_hazhir_small.dds"
  }
 
@@ -131,12 +191,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_hedayat"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_hedayat_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_hekmat"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_hekmat.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_hekmat_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_hekmat_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_hekmat"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_hekmat_small.dds"
  }
 
@@ -151,12 +221,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_jam"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_jam_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_kazemi"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_kazemi.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_kazemi_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_kazemi_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_kazemi"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_kazemi_small.dds"
  }
 
@@ -171,12 +251,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_matin_daftari"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_matin_daftari_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_mohammad_reza"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_mohammad_reza.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_mohammad_reza_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_mohammad_reza_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_mohammad_reza"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_mohammad_reza_small.dds"
  }
 
@@ -191,12 +281,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_mosaddegh"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_mosaddegh_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_mostowfi"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_mostowfi.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_mostowfi_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_mostowfi_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_mostowfi"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_mostowfi_small.dds"
  }
 
@@ -211,12 +311,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_qavam"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_qavam_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_razmara"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_razmara.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_razmara_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_razmara_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_razmara"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_razmara_small.dds"
  }
 
@@ -231,12 +341,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_sadiq"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_sadiq_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_sadr"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_sadr.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_sadr_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_sadr_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_sadr"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_sadr_small.dds"
  }
 
@@ -251,6 +371,11 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_saed"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_saed_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_soheili"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_soheili.dds"
  }
@@ -261,12 +386,22 @@ spriteTypes = {
  }
 
  spriteType = {
+  name = "GFX_idea_PER_gov_soheili"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_soheili_small.dds"
+ }
+
+ spriteType = {
   name = "GFX_portrait_PER_gov_zahedi"
   texturefile = "gfx/leaders/PER/portrait_PER_gov_zahedi.dds"
  }
 
  spriteType = {
   name = "GFX_portrait_PER_gov_zahedi_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_gov_zahedi_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_idea_PER_gov_zahedi"
   texturefile = "gfx/interface/ideas/portrait_PER_gov_zahedi_small.dds"
  }
 

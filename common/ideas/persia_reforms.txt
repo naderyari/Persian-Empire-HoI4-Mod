@@ -11,7 +11,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_PER_metropolitan_iran_idea
 
 			removal_cost = -1
 
@@ -32,7 +32,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_generic_local_self_management
 
 			removal_cost = -1
 

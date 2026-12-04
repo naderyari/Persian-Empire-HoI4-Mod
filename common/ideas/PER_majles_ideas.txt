@@ -1,0 +1,205 @@
+ideas = {
+
+	country = {
+
+		PER_majles_rubber_stamp = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_PER_constitutional_shah
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.03
+				democratic_drift = -0.02
+			}
+		}
+
+		PER_majles_managed = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.0
+			}
+		}
+
+		PER_majles_assertive = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_conference
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = 0.05
+				democratic_drift = 0.02
+			}
+		}
+
+		PER_majles_obstructive = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_commission
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = 0.03
+				democratic_drift = 0.03
+			}
+		}
+
+		PER_majles_railway_tax = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_PER_feat_of_engineering_idea
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.15
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		PER_majles_conscription_law = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_manpower_bonus
+			removal_cost = -1
+			modifier = {
+				conscription = 0.005
+				stability_factor = -0.02
+			}
+		}
+
+		PER_majles_civil_code = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = 0.03
+			}
+		}
+
+		PER_majles_insurance_law = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_economic_increase
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.02
+				stability_factor = 0.01
+			}
+		}
+
+		PER_majles_bank_charter = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_PER_national_bank_iran
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.02
+			}
+		}
+
+		PER_majles_foreign_credit = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_foreign_capital
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = 0.03
+			}
+		}
+
+		PER_majles_mining_concession = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_exploit_mines
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.1
+				stability_factor = -0.03
+			}
+		}
+
+		PER_majles_land_registration = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_agrarian_reform
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = -0.02
+				research_speed_factor = 0.02
+			}
+		}
+
+		PER_majles_census = {
+			allowed = {
+				original_tag = PER
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = GFX_idea_generic_central_management
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+				political_power_factor = 0.02
+			}
+		}
+
+	}
+}

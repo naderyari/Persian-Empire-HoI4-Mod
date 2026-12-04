@@ -1,0 +1,252 @@
+PER_majles_setup = {
+	set_variable = { PER_majles_term = 10 }
+	set_variable = { PER_majles_total_seats = 136 }
+	set_variable = { PER_majles_minority_seats = 4 }
+	set_variable = { PER_seats_court = 86 }
+	set_variable = { PER_seats_modernist = 18 }
+	set_variable = { PER_seats_notables = 20 }
+	set_variable = { PER_seats_clergy = 6 }
+	set_variable = { PER_seats_independent = 6 }
+	266 = {
+		set_variable = { PER_seats = 12 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1000 = {
+		set_variable = { PER_seats = 11 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	416 = {
+		set_variable = { PER_seats = 11 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	420 = {
+		set_variable = { PER_seats = 8 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	412 = {
+		set_variable = { PER_seats = 8 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	419 = {
+		set_variable = { PER_seats = 7 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	411 = {
+		set_variable = { PER_seats = 7 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1082 = {
+		set_variable = { PER_seats = 6 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1086 = {
+		set_variable = { PER_seats = 5 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	413 = {
+		set_variable = { PER_seats = 5 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	414 = {
+		set_variable = { PER_seats = 5 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	417 = {
+		set_variable = { PER_seats = 4 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1083 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1084 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1085 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1001 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1087 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1089 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	410 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1003 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1002 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1093 = {
+		set_variable = { PER_seats = 3 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	421 = {
+		set_variable = { PER_seats = 2 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1088 = {
+		set_variable = { PER_seats = 2 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1090 = {
+		set_variable = { PER_seats = 2 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	418 = {
+		set_variable = { PER_seats = 2 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1091 = {
+		set_variable = { PER_seats = 2 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1004 = {
+		set_variable = { PER_seats = 2 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	1092 = {
+		set_variable = { PER_seats = 1 }
+		add_dynamic_modifier = { modifier = PER_majles_constituency }
+	}
+	set_country_flag = PER_majles_in_session
+	PER_majles_compute_independence = yes
+	PER_majles_update_mood = yes
+}
+
+# Recalculates the Majles national spirit from the independence variable
+PER_majles_update_mood = {
+	clamp_variable = { var = PER_majles_independence min = 0 max = 100 }
+	remove_ideas = { PER_majles_rubber_stamp PER_majles_managed PER_majles_assertive PER_majles_obstructive }
+	if = {
+		limit = {
+			has_country_flag = PER_majles_in_session
+			check_variable = { PER_majles_independence < 25 }
+		}
+		add_ideas = PER_majles_rubber_stamp
+	}
+	else_if = {
+		limit = {
+			has_country_flag = PER_majles_in_session
+			check_variable = { PER_majles_independence < 50 }
+		}
+		add_ideas = PER_majles_managed
+	}
+	else_if = {
+		limit = {
+			has_country_flag = PER_majles_in_session
+			check_variable = { PER_majles_independence < 75 }
+		}
+		add_ideas = PER_majles_assertive
+	}
+	else_if = {
+		limit = { has_country_flag = PER_majles_in_session }
+		add_ideas = PER_majles_obstructive
+	}
+	set_variable = { PER_majles_support_budget = PER_seats_court }
+	add_to_variable = { PER_majles_support_budget = PER_seats_modernist }
+	set_variable = { PER_majles_support_railway_tax = PER_seats_court }
+	add_to_variable = { PER_majles_support_railway_tax = PER_seats_modernist }
+	set_variable = { PER_majles_support_conscription = PER_seats_court }
+	add_to_variable = { PER_majles_support_conscription = PER_seats_modernist }
+	set_variable = { PER_majles_support_civil_code = PER_seats_court }
+	add_to_variable = { PER_majles_support_civil_code = PER_seats_modernist }
+	set_variable = { PER_majles_support_insurance = PER_seats_court }
+	add_to_variable = { PER_majles_support_insurance = PER_seats_modernist }
+	set_variable = { PER_majles_support_bank_charter = PER_seats_court }
+	add_to_variable = { PER_majles_support_bank_charter = PER_seats_modernist }
+	add_to_variable = { PER_majles_support_bank_charter = PER_seats_notables }
+	set_variable = { PER_majles_support_foreign_loan = PER_seats_court }
+	add_to_variable = { PER_majles_support_foreign_loan = PER_seats_modernist }
+	set_variable = { PER_majles_support_concession = PER_seats_court }
+	add_to_variable = { PER_majles_support_concession = PER_seats_notables }
+	set_variable = { PER_majles_support_land_registration = PER_seats_court }
+	add_to_variable = { PER_majles_support_land_registration = PER_seats_modernist }
+	set_variable = { PER_majles_support_census = PER_seats_court }
+	add_to_variable = { PER_majles_support_census = PER_seats_modernist }
+}
+
+# Elects a new Majles. Court-managed elections favour the loyalists;
+# free elections follow the political balance of the country.
+PER_majles_hold_election = {
+	add_to_variable = { PER_majles_term = 1 }
+	set_country_flag = PER_majles_in_session
+	clr_country_flag = PER_majles_dissolved
+	if = {
+		limit = { has_country_flag = PER_majles_managed_election }
+		set_temp_variable_to_random = { var = court_share min = 0.58 max = 0.70 }
+		clr_country_flag = PER_majles_managed_election
+	}
+	else_if = {
+		limit = { has_country_flag = PER_majles_free_election }
+		set_temp_variable_to_random = { var = court_share min = 0.25 max = 0.40 }
+		clr_country_flag = PER_majles_free_election
+	}
+	else = {
+		set_temp_variable_to_random = { var = court_share min = 0.45 max = 0.60 }
+	}
+	if = {
+		limit = { has_stability < 0.4 }
+		subtract_from_temp_variable = { court_share = 0.08 }
+	}
+	set_temp_variable = { free_seats = 132 }
+	set_variable = { PER_seats_court = 132 }
+	multiply_variable = { PER_seats_court = court_share }
+	round_variable = PER_seats_court
+	subtract_from_temp_variable = { free_seats = PER_seats_court }
+	set_temp_variable_to_random = { var = mod_share min = 0.25 max = 0.40 }
+	if = { limit = { has_government = democratic } add_to_temp_variable = { mod_share = 0.10 } }
+	set_variable = { PER_seats_modernist = free_seats }
+	multiply_variable = { PER_seats_modernist = mod_share }
+	round_variable = PER_seats_modernist
+	clamp_variable = { var = PER_seats_modernist max = free_seats }
+	set_temp_variable_to_random = { var = notable_share min = 0.30 max = 0.45 }
+	set_variable = { PER_seats_notables = free_seats }
+	multiply_variable = { PER_seats_notables = notable_share }
+	round_variable = PER_seats_notables
+	set_temp_variable = { left_seats = free_seats }
+	subtract_from_temp_variable = { left_seats = PER_seats_modernist }
+	clamp_variable = { var = PER_seats_notables max = left_seats }
+	subtract_from_temp_variable = { left_seats = PER_seats_notables }
+	set_temp_variable_to_random = { var = clergy_share min = 0.10 max = 0.25 }
+	if = { limit = { has_idea = PER_islamic_traditions_ns } add_to_temp_variable = { clergy_share = 0.05 } }
+	set_variable = { PER_seats_clergy = free_seats }
+	multiply_variable = { PER_seats_clergy = clergy_share }
+	round_variable = PER_seats_clergy
+	clamp_variable = { var = PER_seats_clergy max = left_seats }
+	subtract_from_temp_variable = { left_seats = PER_seats_clergy }
+	set_variable = { PER_seats_independent = left_seats }
+	add_to_variable = { PER_seats_independent = 4 }
+	PER_majles_compute_independence = yes
+	PER_majles_update_mood = yes
+}
+
+# Independence 0-100 from the opposition share: 0 when the court holds
+# three quarters of the house, 100 when it holds a quarter.
+PER_majles_compute_independence = {
+	set_variable = { PER_majles_independence = 136 }
+	subtract_from_variable = { PER_majles_independence = PER_seats_court }
+	multiply_variable = { PER_majles_independence = 1.4706 }
+	subtract_from_variable = { PER_majles_independence = 50 }
+	round_variable = PER_majles_independence
+}
+
+PER_majles_dissolve = {
+	clr_country_flag = PER_majles_in_session
+	set_country_flag = PER_majles_dissolved
+	PER_majles_update_mood = yes
+}

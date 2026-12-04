@@ -1,0 +1,88 @@
+on_actions = {
+	on_daily_PER = {
+		effect = {
+			if = {
+				limit = {
+					date > 1936.1.7
+					date < 1936.3.8
+					NOT = { has_global_flag = PER_news_1_fired }
+					NOT = { has_country_flag = PER_reza_abdicated }
+				}
+				set_global_flag = PER_news_1_fired
+				PER_fire_news_1 = yes
+			}
+			if = {
+				limit = {
+					date > 1936.12.19
+					date < 1937.2.18
+					NOT = { has_global_flag = PER_news_2_fired }
+				}
+				set_global_flag = PER_news_2_fired
+				PER_fire_news_2 = yes
+			}
+			if = {
+				limit = {
+					date > 1937.7.7
+					date < 1937.9.6
+					NOT = { has_global_flag = PER_news_3_fired }
+					has_war = no
+				}
+				set_global_flag = PER_news_3_fired
+				PER_fire_news_3 = yes
+			}
+			if = {
+				limit = {
+					date > 1937.11.6
+					date < 1938.1.6
+					NOT = { has_global_flag = PER_news_4_fired }
+					NOT = { has_country_flag = PER_administrative_reform_1316 }
+				}
+				set_global_flag = PER_news_4_fired
+				PER_fire_news_4 = yes
+			}
+			if = {
+				limit = {
+					date > 1938.8.25
+					date < 1938.10.25
+					NOT = { has_global_flag = PER_news_5_fired }
+					has_war = no
+				}
+				set_global_flag = PER_news_5_fired
+				PER_fire_news_5 = yes
+			}
+			if = {
+				limit = {
+					date > 1939.3.14
+					date < 1939.5.14
+					NOT = { has_global_flag = PER_news_6_fired }
+					has_idea = PER_crown_prince_mohammad_reza
+				}
+				set_global_flag = PER_news_6_fired
+				PER_fire_news_6 = yes
+			}
+			if = {
+				limit = {
+					date > 1939.9.3
+					date < 1939.11.3
+					NOT = { has_global_flag = PER_news_7_fired }
+					has_war = no
+					NOT = { has_government = fascism }
+					NOT = { has_government = communism }
+				}
+				set_global_flag = PER_news_7_fired
+				PER_fire_news_7 = yes
+			}
+			if = {
+				limit = {
+					date > 1941.8.24
+					date < 1941.10.24
+					NOT = { has_global_flag = PER_news_8_fired }
+					has_war_with = SOV
+					has_war_with = ENG
+				}
+				set_global_flag = PER_news_8_fired
+				PER_fire_news_8 = yes
+			}
+		}
+	}
+}
