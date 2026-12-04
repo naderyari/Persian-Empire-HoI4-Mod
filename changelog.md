@@ -1,3 +1,35 @@
+# 0.0.8
+
+### National Spirit Icons
+
+- Replace every question-mark icon with an Iranian or fitting vanilla icon (Saadabad Pact, Trans-Iranian Railway, Bank Melli, Iranian oil company, Lion and Sun, Qorkhaneh, shipyards...)
+- Show premier, minister and crown prince portraits on their national spirits through `GFX_idea_PER_gov_*` sprites
+
+### Decision Menu
+
+- Regroup the decisions into six categories, in this order: The Peacock Throne, Government, Council of Ministers, Majles, Imperial Armed Forces, Oil, Mines and Administration
+- Each category has its own icon, picture and description; empty categories are hidden
+- People and projects appear only in their era (from a year before their historical date); serving premiers and ministers are hidden from the appointment list
+- Premiers can be replaced every six months and ministers every three months; heirs can be changed once a year
+- Premier policies only show while their premier is in office
+
+### Iran First at Game Start
+
+- Iran is pre-selected and shown first among the major countries in the 1936 and 1939 bookmarks
+
+### Iranian World News
+
+- 14 newspaper events: the unveiling decree, the Veresk Bridge, the Saadabad Pact, the abolition of the provinces, the opening of the Trans-Iranian Railway, the royal wedding in Cairo, Iranian neutrality, the Anglo-Soviet invasion, the abdication, conscription, oil nationalisation, Aghajari, Majles elections and the dissolution of the Majles
+- Historical news fires on the real date while history is on course; player decisions fire the matching news once
+
+### The Majles
+
+- National Consultative Assembly of 136 deputies: 132 elected by the states in proportion to population, plus four minority seats
+- Five blocs (Court Loyalists, Progressive Modernists, Landed Notables, Clerical Faction, Independents) and an independence score driving four national spirits, from Rubber-Stamp to Obstructive Majles
+- Elections every two years, managed or free; interpellations, court pressure on deputies, dissolution and reconvening
+- Ten bills that need a majority (budget, sugar and tea monopoly, conscription, civil code, insurance, Bank Melli charter, foreign credit, mining concession, land registration, census)
+- See `docs/majles.md`
+
 # 0.0.7
 
 ### Launch Fixes

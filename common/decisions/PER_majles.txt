@@ -1,0 +1,417 @@
+PER_majles_category = {
+
+	PER_majles_hold_elections = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+
+		visible = {
+			NOT = { has_country_flag = PER_majles_dissolved }
+		}
+
+		available = {
+			has_country_flag = PER_majles_election_due
+		}
+
+		complete_effect = {
+			clr_country_flag = PER_majles_election_due
+			PER_majles_hold_election = yes
+			PER_fire_news_50 = yes
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_majles_manage_elections = {
+		icon = GFX_decision_generic_political_rally
+		cost = 75
+
+		visible = {
+			NOT = { has_government = democratic }
+		}
+
+		available = {
+			has_country_flag = PER_majles_election_due
+			NOT = { has_country_flag = PER_majles_managed_election }
+			NOT = { has_country_flag = PER_majles_free_election }
+		}
+
+		complete_effect = {
+			set_country_flag = PER_majles_managed_election
+			add_stability = -0.02
+			add_popularity = { ideology = democratic popularity = -0.03 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_majles_free_elections = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+
+		visible = {
+			OR = { has_government = democratic has_country_flag = PER_reza_abdicated }
+		}
+
+		available = {
+			has_country_flag = PER_majles_election_due
+			NOT = { has_country_flag = PER_majles_managed_election }
+			NOT = { has_country_flag = PER_majles_free_election }
+		}
+
+		complete_effect = {
+			set_country_flag = PER_majles_free_election
+			add_popularity = { ideology = democratic popularity = 0.05 }
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_majles_interpellation = {
+		icon = GFX_decision_generic_political_address
+		cost = 30
+		days_re_enable = 180
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			check_variable = { PER_majles_independence > 49 }
+		}
+
+		complete_effect = {
+			add_stability = 0.03
+			add_political_power = -40
+			add_to_variable = { PER_majles_independence = 5 }
+			PER_majles_update_mood = yes
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_majles_court_pressure = {
+		icon = GFX_decision_generic_political_rally
+		cost = 50
+		days_re_enable = 365
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			check_variable = { PER_majles_independence > 20 }
+			NOT = { has_country_flag = PER_reza_abdicated }
+		}
+
+		complete_effect = {
+			add_to_variable = { PER_seats_court = 8 }
+			add_to_variable = { PER_seats_independent = -4 }
+			add_to_variable = { PER_seats_clergy = -2 }
+			add_to_variable = { PER_seats_notables = -2 }
+			clamp_variable = { var = PER_seats_independent min = 0 }
+			clamp_variable = { var = PER_seats_clergy min = 0 }
+			clamp_variable = { var = PER_seats_notables min = 0 }
+			add_stability = -0.03
+			PER_majles_compute_independence = yes
+			PER_majles_update_mood = yes
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_majles_dissolve_house = {
+		icon = GFX_decision_generic_prepare_civil_war
+		cost = 100
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			NOT = { has_government = democratic }
+		}
+
+		complete_effect = {
+			PER_majles_dissolve = yes
+			add_stability = -0.10
+			PER_fire_news_51 = yes
+			add_popularity = { ideology = democratic popularity = -0.05 }
+			set_country_flag = PER_majles_election_due
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_majles_reconvene = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+
+		visible = {
+			has_country_flag = PER_majles_dissolved
+		}
+
+		available = {
+			has_country_flag = PER_majles_dissolved
+		}
+
+		complete_effect = {
+			clr_country_flag = PER_majles_dissolved
+			PER_majles_hold_election = yes
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_bill_budget = {
+		icon = GFX_decision_generic_political_address
+		cost = 25
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_budget = yes
+		}
+
+		complete_effect = {
+			add_political_power = 50
+			add_stability = 0.02
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_railway_tax = {
+		icon = GFX_decision_generic_political_address
+		cost = 40
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_railway_tax = yes
+		}
+
+		complete_effect = {
+			add_timed_idea = { idea = PER_majles_railway_tax days = 730 }
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_conscription = {
+		icon = GFX_decision_generic_political_address
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_conscription = yes
+		}
+
+		complete_effect = {
+			add_manpower = 20000
+			add_ideas = PER_majles_conscription_law
+			PER_fire_news_21 = yes
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_civil_code = {
+		icon = GFX_decision_generic_political_address
+		cost = 30
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_civil_code = yes
+		}
+
+		complete_effect = {
+			add_ideas = PER_majles_civil_code
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_insurance = {
+		icon = GFX_decision_generic_political_address
+		cost = 25
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_insurance = yes
+		}
+
+		complete_effect = {
+			add_ideas = PER_majles_insurance_law
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_bank_charter = {
+		icon = GFX_decision_generic_political_address
+		cost = 40
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_bank_charter = yes
+		}
+
+		complete_effect = {
+			add_ideas = PER_majles_bank_charter
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_foreign_loan = {
+		icon = GFX_decision_generic_political_address
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_foreign_loan = yes
+			NOT = { has_idea = PER_policy_nationalize_oil }
+		}
+
+		complete_effect = {
+			add_political_power = 75
+			add_ideas = PER_majles_foreign_credit
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_concession = {
+		icon = GFX_decision_generic_political_address
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_concession = yes
+			NOT = { has_idea = PER_policy_nationalize_oil }
+		}
+
+		complete_effect = {
+			add_ideas = PER_majles_mining_concession
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_land_registration = {
+		icon = GFX_decision_generic_political_address
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_land_registration = yes
+		}
+
+		complete_effect = {
+			add_ideas = PER_majles_land_registration
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bill_census = {
+		icon = GFX_decision_generic_political_address
+		cost = 25
+		fire_only_once = yes
+
+		visible = {
+			has_country_flag = PER_majles_in_session
+		}
+
+		available = {
+			has_country_flag = PER_majles_in_session
+			PER_majles_passes_census = yes
+		}
+
+		complete_effect = {
+			add_ideas = PER_majles_census
+			add_to_variable = { PER_majles_bills_passed = 1 }
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+}

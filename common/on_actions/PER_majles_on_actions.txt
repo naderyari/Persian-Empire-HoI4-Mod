@@ -1,0 +1,42 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			PER = {
+				if = {
+					limit = { NOT = { has_country_flag = PER_majles_initialized } }
+					set_country_flag = PER_majles_initialized
+					PER_majles_setup = yes
+				}
+			}
+		}
+	}
+
+	on_monthly_PER = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = PER_majles_in_session
+					NOT = { has_country_flag = PER_majles_election_due }
+					NOT = { has_country_flag = PER_majles_term_running }
+				}
+				set_country_flag = { flag = PER_majles_term_running days = 730 value = 1 }
+			}
+			if = {
+				limit = {
+					has_country_flag = PER_majles_in_session
+					NOT = { has_country_flag = PER_majles_term_running }
+					NOT = { has_country_flag = PER_majles_election_due }
+				}
+				set_country_flag = PER_majles_election_due
+			}
+			if = {
+				limit = {
+					has_country_flag = PER_majles_in_session
+					has_stability < 0.35
+				}
+				add_to_variable = { PER_majles_independence = 1 }
+				PER_majles_update_mood = yes
+			}
+		}
+	}
+}

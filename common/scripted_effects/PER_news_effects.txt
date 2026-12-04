@@ -1,0 +1,211 @@
+PER_fire_news_1 = {
+	if = { limit = { has_global_flag = PER_news_1_sent } }
+	else = {
+	set_global_flag = PER_news_1_sent
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = PER
+				tag = TUR
+				tag = IRQ
+				tag = AFG
+				tag = SOV
+				tag = ENG
+				tag = RAJ
+				tag = SAU
+			}
+		}
+		news_event = { id = PER_news.1 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_2 = {
+	if = { limit = { has_global_flag = PER_news_2_sent } }
+	else = {
+	set_global_flag = PER_news_2_sent
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = PER
+				tag = TUR
+				tag = IRQ
+				tag = AFG
+				tag = SOV
+				tag = ENG
+				tag = RAJ
+				tag = SAU
+			}
+		}
+		news_event = { id = PER_news.2 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_3 = {
+	if = { limit = { has_global_flag = PER_news_3_sent } }
+	else = {
+	set_global_flag = PER_news_3_sent
+	every_country = {
+		news_event = { id = PER_news.3 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_4 = {
+	if = { limit = { has_global_flag = PER_news_4_sent } }
+	else = {
+	set_global_flag = PER_news_4_sent
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = PER
+				tag = TUR
+				tag = IRQ
+				tag = AFG
+				tag = SOV
+				tag = ENG
+				tag = RAJ
+				tag = SAU
+			}
+		}
+		news_event = { id = PER_news.4 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_5 = {
+	if = { limit = { has_global_flag = PER_news_5_sent } }
+	else = {
+	set_global_flag = PER_news_5_sent
+	every_country = {
+		news_event = { id = PER_news.5 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_6 = {
+	if = { limit = { has_global_flag = PER_news_6_sent } }
+	else = {
+	set_global_flag = PER_news_6_sent
+	every_country = {
+		news_event = { id = PER_news.6 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_7 = {
+	if = { limit = { has_global_flag = PER_news_7_sent } }
+	else = {
+	set_global_flag = PER_news_7_sent
+	every_country = {
+		news_event = { id = PER_news.7 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_8 = {
+	if = { limit = { has_global_flag = PER_news_8_sent } }
+	else = {
+	set_global_flag = PER_news_8_sent
+	every_country = {
+		news_event = { id = PER_news.8 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_20 = {
+	if = { limit = { has_global_flag = PER_news_20_sent } }
+	else = {
+	set_global_flag = PER_news_20_sent
+	every_country = {
+		news_event = { id = PER_news.20 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_21 = {
+	if = { limit = { has_global_flag = PER_news_21_sent } }
+	else = {
+	set_global_flag = PER_news_21_sent
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = PER
+				tag = TUR
+				tag = IRQ
+				tag = AFG
+				tag = SOV
+				tag = ENG
+				tag = RAJ
+				tag = SAU
+			}
+		}
+		news_event = { id = PER_news.21 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_22 = {
+	if = { limit = { has_global_flag = PER_news_22_sent } }
+	else = {
+	set_global_flag = PER_news_22_sent
+	every_country = {
+		news_event = { id = PER_news.22 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_23 = {
+	if = { limit = { has_global_flag = PER_news_23_sent } }
+	else = {
+	set_global_flag = PER_news_23_sent
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = PER
+				tag = TUR
+				tag = IRQ
+				tag = AFG
+				tag = SOV
+				tag = ENG
+				tag = RAJ
+				tag = SAU
+			}
+		}
+		news_event = { id = PER_news.23 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_50 = {
+	if = { limit = { has_global_flag = PER_news_50_sent } }
+	else = {
+	set_global_flag = PER_news_50_sent
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = PER
+				tag = TUR
+				tag = IRQ
+				tag = AFG
+				tag = SOV
+				tag = ENG
+				tag = RAJ
+				tag = SAU
+			}
+		}
+		news_event = { id = PER_news.50 days = 0 }
+	}
+	}
+}
+
+PER_fire_news_51 = {
+	if = { limit = { has_global_flag = PER_news_51_sent } }
+	else = {
+	set_global_flag = PER_news_51_sent
+	every_country = {
+		news_event = { id = PER_news.51 days = 0 }
+	}
+	}
+}

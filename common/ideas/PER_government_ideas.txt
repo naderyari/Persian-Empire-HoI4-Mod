@@ -11,7 +11,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_foroughi_small
+			picture = GFX_idea_PER_gov_foroughi
 
 			removal_cost = -1
 
@@ -32,7 +32,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_mostowfi_small
+			picture = GFX_idea_PER_gov_mostowfi
 
 			removal_cost = -1
 
@@ -52,7 +52,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_hedayat_small
+			picture = GFX_idea_PER_gov_hedayat
 
 			removal_cost = -1
 
@@ -72,7 +72,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_jam_small
+			picture = GFX_idea_PER_gov_jam
 
 			removal_cost = -1
 
@@ -93,7 +93,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_matin_daftari_small
+			picture = GFX_idea_PER_gov_matin_daftari
 
 			removal_cost = -1
 
@@ -113,7 +113,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_ali_mansur_small
+			picture = GFX_idea_PER_gov_ali_mansur
 
 			removal_cost = -1
 
@@ -133,7 +133,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_soheili_small
+			picture = GFX_idea_PER_gov_soheili
 
 			removal_cost = -1
 
@@ -153,7 +153,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_qavam_small
+			picture = GFX_idea_PER_gov_qavam
 
 			removal_cost = -1
 
@@ -173,7 +173,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_saed_small
+			picture = GFX_idea_PER_gov_saed
 
 			removal_cost = -1
 
@@ -192,7 +192,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_bayat_small
+			picture = GFX_idea_PER_gov_bayat
 
 			removal_cost = -1
 
@@ -212,7 +212,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_hakimi_small
+			picture = GFX_idea_PER_gov_hakimi
 
 			removal_cost = -1
 
@@ -231,7 +231,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_sadr_small
+			picture = GFX_idea_PER_gov_sadr
 
 			removal_cost = -1
 
@@ -250,7 +250,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_hazhir_small
+			picture = GFX_idea_PER_gov_hazhir
 
 			removal_cost = -1
 
@@ -270,7 +270,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_razmara_small
+			picture = GFX_idea_PER_gov_razmara
 
 			removal_cost = -1
 
@@ -291,7 +291,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_fahimi_small
+			picture = GFX_idea_PER_gov_fahimi
 
 			removal_cost = -1
 
@@ -310,7 +310,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_ala_small
+			picture = GFX_idea_PER_gov_ala
 
 			removal_cost = -1
 
@@ -330,7 +330,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_mosaddegh_small
+			picture = GFX_idea_PER_gov_mosaddegh
 
 			removal_cost = -1
 
@@ -351,7 +351,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_zahedi_small
+			picture = GFX_idea_PER_gov_zahedi
 
 			removal_cost = -1
 
@@ -372,7 +372,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_ala_small
+			picture = GFX_idea_PER_gov_ala
 
 			removal_cost = -1
 
@@ -391,7 +391,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_jam_small
+			picture = GFX_idea_PER_gov_jam
 
 			removal_cost = -1
 
@@ -410,7 +410,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_alam_small
+			picture = GFX_idea_PER_gov_alam
 
 			removal_cost = -1
 
@@ -429,7 +429,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_kazemi_small
+			picture = GFX_idea_PER_gov_kazemi
 
 			removal_cost = -1
 
@@ -466,7 +466,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_soheili_small
+			picture = GFX_idea_PER_gov_soheili
 
 			removal_cost = -1
 
@@ -485,7 +485,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_jam_small
+			picture = GFX_idea_PER_gov_jam
 
 			removal_cost = -1
 
@@ -504,7 +504,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_forouhar_small
+			picture = GFX_idea_PER_gov_forouhar
 
 			removal_cost = -1
 
@@ -523,7 +523,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_hazhir_small
+			picture = GFX_idea_PER_gov_hazhir
 
 			removal_cost = -1
 
@@ -542,7 +542,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_davar_small
+			picture = GFX_idea_PER_gov_davar
 
 			removal_cost = -1
 
@@ -562,7 +562,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_badr_small
+			picture = GFX_idea_PER_gov_badr
 
 			removal_cost = -1
 
@@ -581,7 +581,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_forouhar_small
+			picture = GFX_idea_PER_gov_forouhar
 
 			removal_cost = -1
 
@@ -600,7 +600,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_amir_ahmadi_small
+			picture = GFX_idea_PER_gov_amir_ahmadi
 
 			removal_cost = -1
 
@@ -638,7 +638,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_razmara_small
+			picture = GFX_idea_PER_gov_razmara
 
 			removal_cost = -1
 
@@ -658,7 +658,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_sadr_small
+			picture = GFX_idea_PER_gov_sadr
 
 			removal_cost = -1
 
@@ -676,7 +676,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_matin_daftari_small
+			picture = GFX_idea_PER_gov_matin_daftari
 
 			removal_cost = -1
 
@@ -695,7 +695,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_hekmat_small
+			picture = GFX_idea_PER_gov_hekmat
 
 			removal_cost = -1
 
@@ -714,7 +714,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_sadiq_small
+			picture = GFX_idea_PER_gov_sadiq
 
 			removal_cost = -1
 
@@ -751,7 +751,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_foroughi_small
+			picture = GFX_idea_PER_gov_foroughi
 
 			removal_cost = -1
 
@@ -770,7 +770,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_portrait_PER_gov_mohammad_reza_small
+			picture = GFX_idea_PER_gov_mohammad_reza
 
 			removal_cost = -1
 
@@ -790,7 +790,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_idea_generic_political_advisor_arab_2
+			picture = GFX_idea_PER_shahbaz
 
 			removal_cost = -1
 
@@ -810,7 +810,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_idea_generic_political_advisor_arab_1
+			picture = GFX_idea_PER_shahbaz
 
 			removal_cost = -1
 
@@ -830,7 +830,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_PER_adult_literacy_idea
 
 			removal_cost = -1
 
@@ -849,7 +849,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_PER_saadabad_pact
 
 			removal_cost = -1
 
@@ -868,7 +868,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_PER_feat_of_engineering_idea
 
 			removal_cost = -1
 
@@ -887,7 +887,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_generic_license_production
 
 			removal_cost = -1
 
@@ -906,7 +906,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_generic_deal_with_the_devil
 
 			removal_cost = -1
 
@@ -926,7 +926,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_generic_conference
 
 			removal_cost = -1
 
@@ -945,7 +945,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_generic_acquire_tanks
 
 			removal_cost = -1
 
@@ -965,7 +965,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_PER_iranian_oil_company
 
 			removal_cost = -1
 
@@ -985,7 +985,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = PLACEHOLDER_idea_icon
+			picture = GFX_idea_generic_foreign_capital
 
 			removal_cost = -1
 
@@ -1005,7 +1005,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = GFX_decision_generic_political_rally
+			picture = GFX_idea_generic_king_handled
 
 			removal_cost = -1
 

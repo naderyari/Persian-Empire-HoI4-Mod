@@ -1,18 +1,217 @@
-PER_premiership_category = {
+PER_government_category = {
 
+	PER_enact_university = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_foroughi
+		}
+
+		available = {
+			date > 1936.2.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_university_endowment
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_saadabad = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_jam
+		}
+
+		available = {
+			date > 1937.7.8
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_saadabad_pact
+			PER_fire_news_3 = yes
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_railway = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_jam
+		}
+
+		available = {
+			date > 1938.5.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_trans_iranian_railway
+			PER_fire_news_5 = yes
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_german_trade = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_matin_daftari
+		}
+
+		available = {
+			date > 1939.12.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_german_trade
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_soviet_oil = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 80
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_qavam
+		}
+
+		available = {
+			date > 1946.3.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_soviet_oil
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_aioc = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_qavam
+		}
+
+		available = {
+			date > 1946.10.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_aioc_negotiation
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_army = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_razmara
+		}
+
+		available = {
+			date > 1950.7.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_army_modernization
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_nationalize = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 80
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_mosaddegh
+		}
+
+		available = {
+			date > 1951.4.20
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_nationalize_oil
+			remove_ideas = PER_anglo_iranian_oil_ns
+			413 = { add_resource = { type = oil amount = 10 } }
+			PER_fire_news_22 = yes
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	PER_enact_consortium = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+
+		visible = {
+			has_idea = PER_pm_zahedi
+		}
+
+		available = {
+			date > 1954.8.1
+		}
+
+		complete_effect = {
+			add_ideas = PER_policy_oil_consortium
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
 	PER_appoint_pm_foroughi = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_pm_foroughi }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_pm_foroughi }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_foroughi
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -22,16 +221,21 @@ PER_premiership_category = {
 	PER_appoint_pm_mostowfi = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_pm_mostowfi }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_pm_mostowfi }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_mostowfi
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -41,16 +245,21 @@ PER_premiership_category = {
 	PER_appoint_pm_hedayat = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_pm_hedayat }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_pm_hedayat }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_hedayat
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -60,16 +269,21 @@ PER_premiership_category = {
 	PER_appoint_pm_jam = {
 		icon = GFX_decision_generic_political_address
 		cost = 0
-		fire_only_once = yes
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_pm_jam }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_pm_jam }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_jam
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -79,16 +293,21 @@ PER_premiership_category = {
 	PER_appoint_pm_matin_daftari = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1938.11.1
+			NOT = { has_idea = PER_pm_matin_daftari }
+		}
 
 		available = {
 			date > 1939.11.1
-			NOT = { has_idea = PER_pm_matin_daftari }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_matin_daftari
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -98,16 +317,21 @@ PER_premiership_category = {
 	PER_appoint_pm_ali_mansur = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1939.6.1
+			NOT = { has_idea = PER_pm_ali_mansur }
+		}
 
 		available = {
 			date > 1940.6.1
-			NOT = { has_idea = PER_pm_ali_mansur }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_ali_mansur
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -117,16 +341,21 @@ PER_premiership_category = {
 	PER_appoint_pm_soheili = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1941.2.1
+			NOT = { has_idea = PER_pm_soheili }
+		}
 
 		available = {
 			date > 1942.2.1
-			NOT = { has_idea = PER_pm_soheili }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_soheili
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -136,16 +365,21 @@ PER_premiership_category = {
 	PER_appoint_pm_qavam = {
 		icon = GFX_decision_generic_political_address
 		cost = 100
-		fire_only_once = yes
+
+		visible = {
+			date > 1941.8.1
+			NOT = { has_idea = PER_pm_qavam }
+		}
 
 		available = {
 			date > 1942.8.1
-			NOT = { has_idea = PER_pm_qavam }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_qavam
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -155,16 +389,21 @@ PER_premiership_category = {
 	PER_appoint_pm_saed = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1943.3.1
+			NOT = { has_idea = PER_pm_saed }
+		}
 
 		available = {
 			date > 1944.3.1
-			NOT = { has_idea = PER_pm_saed }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_saed
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -174,16 +413,21 @@ PER_premiership_category = {
 	PER_appoint_pm_bayat = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1943.11.1
+			NOT = { has_idea = PER_pm_bayat }
+		}
 
 		available = {
 			date > 1944.11.1
-			NOT = { has_idea = PER_pm_bayat }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_bayat
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -193,16 +437,21 @@ PER_premiership_category = {
 	PER_appoint_pm_hakimi = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1944.4.1
+			NOT = { has_idea = PER_pm_hakimi }
+		}
 
 		available = {
 			date > 1945.4.1
-			NOT = { has_idea = PER_pm_hakimi }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_hakimi
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -212,16 +461,21 @@ PER_premiership_category = {
 	PER_appoint_pm_sadr = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1944.6.1
+			NOT = { has_idea = PER_pm_sadr }
+		}
 
 		available = {
 			date > 1945.6.1
-			NOT = { has_idea = PER_pm_sadr }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_sadr
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -231,16 +485,21 @@ PER_premiership_category = {
 	PER_appoint_pm_hazhir = {
 		icon = GFX_decision_generic_political_address
 		cost = 80
-		fire_only_once = yes
+
+		visible = {
+			date > 1947.6.1
+			NOT = { has_idea = PER_pm_hazhir }
+		}
 
 		available = {
 			date > 1948.6.1
-			NOT = { has_idea = PER_pm_hazhir }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_hazhir
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -250,16 +509,21 @@ PER_premiership_category = {
 	PER_appoint_pm_razmara = {
 		icon = GFX_decision_generic_political_address
 		cost = 100
-		fire_only_once = yes
+
+		visible = {
+			date > 1949.6.1
+			NOT = { has_idea = PER_pm_razmara }
+		}
 
 		available = {
 			date > 1950.6.1
-			NOT = { has_idea = PER_pm_razmara }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_razmara
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -269,16 +533,21 @@ PER_premiership_category = {
 	PER_appoint_pm_fahimi = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+
+		visible = {
+			date > 1950.3.1
+			NOT = { has_idea = PER_pm_fahimi }
+		}
 
 		available = {
 			date > 1951.3.1
-			NOT = { has_idea = PER_pm_fahimi }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_fahimi
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -288,16 +557,21 @@ PER_premiership_category = {
 	PER_appoint_pm_ala = {
 		icon = GFX_decision_generic_political_address
 		cost = 75
-		fire_only_once = yes
+
+		visible = {
+			date > 1950.3.10
+			NOT = { has_idea = PER_pm_ala }
+		}
 
 		available = {
 			date > 1951.3.10
-			NOT = { has_idea = PER_pm_ala }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_ala
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -307,16 +581,21 @@ PER_premiership_category = {
 	PER_appoint_pm_mosaddegh = {
 		icon = GFX_decision_generic_political_address
 		cost = 100
-		fire_only_once = yes
+
+		visible = {
+			date > 1950.4.1
+			NOT = { has_idea = PER_pm_mosaddegh }
+		}
 
 		available = {
 			date > 1951.4.1
-			NOT = { has_idea = PER_pm_mosaddegh }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_mosaddegh
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -326,16 +605,21 @@ PER_premiership_category = {
 	PER_appoint_pm_zahedi = {
 		icon = GFX_decision_generic_political_address
 		cost = 100
-		fire_only_once = yes
+
+		visible = {
+			date > 1952.8.1
+			NOT = { has_idea = PER_pm_zahedi }
+		}
 
 		available = {
 			date > 1953.8.1
-			NOT = { has_idea = PER_pm_zahedi }
+			NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }
 		}
 
 		complete_effect = {
 			PER_clear_pm = yes
 			add_ideas = PER_pm_zahedi
+			set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }
 		}
 
 		ai_will_do = {
@@ -349,11 +633,15 @@ PER_cabinet_category = {
 	PER_appoint_court_ala = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_court_ala }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_court_ala }
 		}
 
 		complete_effect = {
@@ -368,11 +656,15 @@ PER_cabinet_category = {
 	PER_appoint_court_jam = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1938.1.1
+			NOT = { has_idea = PER_min_court_jam }
+		}
 
 		available = {
 			date > 1939.1.1
-			NOT = { has_idea = PER_min_court_jam }
 		}
 
 		complete_effect = {
@@ -387,11 +679,15 @@ PER_cabinet_category = {
 	PER_appoint_court_alam = {
 		icon = GFX_decision_generic_political_address
 		cost = 60
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1952.1.1
+			NOT = { has_idea = PER_min_court_alam }
+		}
 
 		available = {
 			date > 1953.1.1
-			NOT = { has_idea = PER_min_court_alam }
 		}
 
 		complete_effect = {
@@ -406,11 +702,15 @@ PER_cabinet_category = {
 	PER_appoint_foreign_kazemi = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_foreign_kazemi }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_foreign_kazemi }
 		}
 
 		complete_effect = {
@@ -425,11 +725,15 @@ PER_cabinet_category = {
 	PER_appoint_foreign_rais = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1937.1.1
+			NOT = { has_idea = PER_min_foreign_rais }
+		}
 
 		available = {
 			date > 1938.1.1
-			NOT = { has_idea = PER_min_foreign_rais }
 		}
 
 		complete_effect = {
@@ -444,11 +748,15 @@ PER_cabinet_category = {
 	PER_appoint_foreign_soheili = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1941.1.1
+			NOT = { has_idea = PER_min_foreign_soheili }
+		}
 
 		available = {
 			date > 1942.1.1
-			NOT = { has_idea = PER_min_foreign_soheili }
 		}
 
 		complete_effect = {
@@ -463,11 +771,15 @@ PER_cabinet_category = {
 	PER_appoint_interior_jam = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_interior_jam }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_interior_jam }
 		}
 
 		complete_effect = {
@@ -482,11 +794,15 @@ PER_cabinet_category = {
 	PER_appoint_interior_forouhar = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1936.1.1
+			NOT = { has_idea = PER_min_interior_forouhar }
+		}
 
 		available = {
 			date > 1937.1.1
-			NOT = { has_idea = PER_min_interior_forouhar }
 		}
 
 		complete_effect = {
@@ -501,11 +817,15 @@ PER_cabinet_category = {
 	PER_appoint_interior_hazhir = {
 		icon = GFX_decision_generic_political_address
 		cost = 60
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1942.1.1
+			NOT = { has_idea = PER_min_interior_hazhir }
+		}
 
 		available = {
 			date > 1943.1.1
-			NOT = { has_idea = PER_min_interior_hazhir }
 		}
 
 		complete_effect = {
@@ -520,11 +840,15 @@ PER_cabinet_category = {
 	PER_appoint_finance_davar = {
 		icon = GFX_decision_generic_industry
 		cost = 60
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_finance_davar }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_finance_davar }
 		}
 
 		complete_effect = {
@@ -539,11 +863,15 @@ PER_cabinet_category = {
 	PER_appoint_finance_badr = {
 		icon = GFX_decision_generic_industry
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1936.3.1
+			NOT = { has_idea = PER_min_finance_badr }
+		}
 
 		available = {
 			date > 1937.3.1
-			NOT = { has_idea = PER_min_finance_badr }
 		}
 
 		complete_effect = {
@@ -558,11 +886,15 @@ PER_cabinet_category = {
 	PER_appoint_finance_forouhar = {
 		icon = GFX_decision_generic_industry
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1941.1.1
+			NOT = { has_idea = PER_min_finance_forouhar }
+		}
 
 		available = {
 			date > 1942.1.1
-			NOT = { has_idea = PER_min_finance_forouhar }
 		}
 
 		complete_effect = {
@@ -577,11 +909,15 @@ PER_cabinet_category = {
 	PER_appoint_war_amir_ahmadi = {
 		icon = GFX_decision_generic_political_rally
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_war_amir_ahmadi }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_war_amir_ahmadi }
 		}
 
 		complete_effect = {
@@ -596,11 +932,15 @@ PER_cabinet_category = {
 	PER_appoint_war_afkhami = {
 		icon = GFX_decision_generic_political_rally
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1937.1.1
+			NOT = { has_idea = PER_min_war_afkhami }
+		}
 
 		available = {
 			date > 1938.1.1
-			NOT = { has_idea = PER_min_war_afkhami }
 		}
 
 		complete_effect = {
@@ -615,11 +955,15 @@ PER_cabinet_category = {
 	PER_appoint_war_razmara = {
 		icon = GFX_decision_generic_political_rally
 		cost = 60
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1942.1.1
+			NOT = { has_idea = PER_min_war_razmara }
+		}
 
 		available = {
 			date > 1943.1.1
-			NOT = { has_idea = PER_min_war_razmara }
 		}
 
 		complete_effect = {
@@ -634,11 +978,15 @@ PER_cabinet_category = {
 	PER_appoint_justice_sadr = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_justice_sadr }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_justice_sadr }
 		}
 
 		complete_effect = {
@@ -653,11 +1001,15 @@ PER_cabinet_category = {
 	PER_appoint_justice_matin_daftari = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1936.1.1
+			NOT = { has_idea = PER_min_justice_matin_daftari }
+		}
 
 		available = {
 			date > 1937.1.1
-			NOT = { has_idea = PER_min_justice_matin_daftari }
 		}
 
 		complete_effect = {
@@ -672,11 +1024,15 @@ PER_cabinet_category = {
 	PER_appoint_education_hekmat = {
 		icon = GFX_decision_generic_research
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_education_hekmat }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_education_hekmat }
 		}
 
 		complete_effect = {
@@ -691,11 +1047,15 @@ PER_cabinet_category = {
 	PER_appoint_education_sadiq = {
 		icon = GFX_decision_generic_research
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1940.1.1
+			NOT = { has_idea = PER_min_education_sadiq }
+		}
 
 		available = {
 			date > 1941.1.1
-			NOT = { has_idea = PER_min_education_sadiq }
 		}
 
 		complete_effect = {
@@ -710,11 +1070,15 @@ PER_cabinet_category = {
 	PER_appoint_public_works_buzarjomehri = {
 		icon = GFX_decision_generic_construction
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			always = yes
+			NOT = { has_idea = PER_min_public_works_buzarjomehri }
+		}
 
 		available = {
 			date > 1936.1.1
-			NOT = { has_idea = PER_min_public_works_buzarjomehri }
 		}
 
 		complete_effect = {
@@ -729,11 +1093,15 @@ PER_cabinet_category = {
 	PER_appoint_public_works_foroughi = {
 		icon = GFX_decision_generic_construction
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 90
+
+		visible = {
+			date > 1937.1.1
+			NOT = { has_idea = PER_min_public_works_foroughi }
+		}
 
 		available = {
 			date > 1938.1.1
-			NOT = { has_idea = PER_min_public_works_foroughi }
 		}
 
 		complete_effect = {
@@ -747,20 +1115,26 @@ PER_cabinet_category = {
 	}
 }
 
-PER_monarchy_category = {
+PER_crown_category = {
 
 	PER_designate_crown_prince_mohammad_reza = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 365
+
+		visible = {
+			NOT = { has_country_flag = PER_reza_abdicated }
+			NOT = { has_idea = PER_crown_prince_mohammad_reza }
+		}
 
 		available = {
-			NOT = { has_idea = PER_crown_prince_mohammad_reza }
+			has_stability > 0.3
 		}
 
 		complete_effect = {
 			PER_clear_crown_prince = yes
 			add_ideas = PER_crown_prince_mohammad_reza
+			add_stability = -0.03
 		}
 
 		ai_will_do = {
@@ -770,15 +1144,21 @@ PER_monarchy_category = {
 	PER_designate_crown_prince_ali_reza = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 365
+
+		visible = {
+			NOT = { has_country_flag = PER_reza_abdicated }
+			NOT = { has_idea = PER_crown_prince_ali_reza }
+		}
 
 		available = {
-			NOT = { has_idea = PER_crown_prince_ali_reza }
+			has_stability > 0.3
 		}
 
 		complete_effect = {
 			PER_clear_crown_prince = yes
 			add_ideas = PER_crown_prince_ali_reza
+			add_stability = -0.03
 		}
 
 		ai_will_do = {
@@ -788,15 +1168,21 @@ PER_monarchy_category = {
 	PER_designate_crown_prince_gholam_reza = {
 		icon = GFX_decision_generic_political_address
 		cost = 50
-		fire_only_once = yes
+		days_re_enable = 365
+
+		visible = {
+			NOT = { has_country_flag = PER_reza_abdicated }
+			NOT = { has_idea = PER_crown_prince_gholam_reza }
+		}
 
 		available = {
-			NOT = { has_idea = PER_crown_prince_gholam_reza }
+			has_stability > 0.3
 		}
 
 		complete_effect = {
 			PER_clear_crown_prince = yes
 			add_ideas = PER_crown_prince_gholam_reza
+			add_stability = -0.03
 		}
 
 		ai_will_do = {
@@ -808,9 +1194,13 @@ PER_monarchy_category = {
 		cost = 50
 		fire_only_once = yes
 
+		visible = {
+			date > 1938.1.1
+			has_idea = PER_crown_prince_mohammad_reza
+		}
+
 		available = {
 			date > 1938.11.1
-			NOT = { has_country_flag = PER_article_37_amended }
 		}
 
 		complete_effect = {
@@ -828,16 +1218,20 @@ PER_monarchy_category = {
 		cost = 50
 		fire_only_once = yes
 
+		visible = {
+			has_country_flag = PER_article_37_amended
+		}
+
 		available = {
 			date > 1939.3.1
 			has_country_flag = PER_article_37_amended
-			NOT = { has_country_flag = PER_fawzia_married }
 		}
 
 		complete_effect = {
 			set_country_flag = PER_fawzia_married
 			add_stability = 0.03
 			add_political_power = 25
+			PER_fire_news_6 = yes
 		}
 
 		ai_will_do = {
@@ -849,11 +1243,14 @@ PER_monarchy_category = {
 		cost = 150
 		fire_only_once = yes
 
+		visible = {
+			NOT = { has_country_flag = PER_reza_abdicated }
+		}
+
 		available = {
 			date > 1936.6.1
 			has_stability > 0.4
 			has_idea = PER_crown_prince_mohammad_reza
-			NOT = { has_country_flag = PER_reza_abdicated }
 		}
 
 		complete_effect = {
@@ -862,184 +1259,8 @@ PER_monarchy_category = {
 			retire_country_leader = yes
 			promote_character = { character = PER_mohammed_reza_pahlavi ideology = despotism }
 			add_timed_idea = { idea = PER_abdication_crisis days = 180 }
+			PER_fire_news_20 = yes
 			custom_effect_tooltip = PER_abdicate_reza_shah_tt
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-}
-
-PER_premiership_policies_category = {
-
-	PER_enact_university = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 50
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_foroughi
-			date > 1936.2.1
-			NOT = { has_idea = PER_policy_university_endowment }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_university_endowment
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_saadabad = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 60
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_jam
-			date > 1937.7.8
-			NOT = { has_idea = PER_policy_saadabad_pact }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_saadabad_pact
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_railway = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 60
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_jam
-			date > 1938.5.1
-			NOT = { has_idea = PER_policy_trans_iranian_railway }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_trans_iranian_railway
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_german_trade = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 60
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_matin_daftari
-			date > 1939.12.1
-			NOT = { has_idea = PER_policy_german_trade }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_german_trade
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_soviet_oil = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 80
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_qavam
-			date > 1946.3.1
-			NOT = { has_idea = PER_policy_soviet_oil }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_soviet_oil
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_aioc = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 60
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_qavam
-			date > 1946.10.1
-			NOT = { has_idea = PER_policy_aioc_negotiation }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_aioc_negotiation
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_army = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 60
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_razmara
-			date > 1950.7.1
-			NOT = { has_idea = PER_policy_army_modernization }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_army_modernization
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_nationalize = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 80
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_mosaddegh
-			date > 1951.4.20
-			NOT = { has_idea = PER_policy_nationalize_oil }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_nationalize_oil
-			remove_ideas = PER_anglo_iranian_oil_ns
-			413 = { add_resource = { type = oil amount = 10 } }
-		}
-
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	PER_enact_consortium = {
-		icon = GFX_decision_generic_political_discourse
-		cost = 60
-		fire_only_once = yes
-
-		available = {
-			has_idea = PER_pm_zahedi
-			date > 1954.8.1
-			NOT = { has_idea = PER_policy_oil_consortium }
-		}
-
-		complete_effect = {
-			add_ideas = PER_policy_oil_consortium
 		}
 
 		ai_will_do = {

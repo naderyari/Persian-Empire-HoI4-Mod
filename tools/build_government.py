@@ -63,7 +63,7 @@ def has_portrait(token):
 
 def minister_picture(token):
     if has_portrait(token):
-        return f"GFX_portrait_PER_gov_{token}_small"
+        return f"GFX_idea_PER_gov_{token}"
     return "GFX_idea_generic_political_advisor_arab_3"
 
 
@@ -230,18 +230,30 @@ MINISTRIES = [
 # token, name, idea, picture, modifiers, description
 PRINCES = [
     ("mohammad_reza", "Mohammad Reza Pahlavi", "PER_crown_prince_mohammad_reza",
-     "GFX_portrait_PER_gov_mohammad_reza_small",
+     "GFX_idea_PER_gov_mohammad_reza",
      {"political_power_factor": 0.05, "stability_factor": 0.02, "research_speed_factor": 0.02},
      "The 16-year-old heir, educated in Switzerland and groomed for a modern Iran."),
     ("ali_reza", "Ali Reza Pahlavi", "PER_crown_prince_ali_reza",
-     "GFX_idea_generic_political_advisor_arab_2",
+     "GFX_idea_PER_shahbaz",
      {"stability_factor": 0.03, "army_defence_factor": 0.02, "research_speed_factor": -0.01},
      "The second son, raised as a soldier and favoured by the conservative court."),
     ("gholam_reza", "Gholam Reza Pahlavi", "PER_crown_prince_gholam_reza",
-     "GFX_idea_generic_political_advisor_arab_1",
+     "GFX_idea_PER_shahbaz",
      {"political_power_factor": 0.02, "war_support_factor": 0.02, "stability_factor": -0.02},
      "A young and popular prince with little political experience."),
 ]
+
+POLICY_ICONS = {
+    "university": "GFX_idea_PER_adult_literacy_idea",
+    "saadabad": "GFX_idea_PER_saadabad_pact",
+    "railway": "GFX_idea_PER_feat_of_engineering_idea",
+    "german_trade": "GFX_idea_generic_license_production",
+    "soviet_oil": "GFX_idea_generic_deal_with_the_devil",
+    "aioc": "GFX_idea_generic_conference",
+    "army": "GFX_idea_generic_acquire_tanks",
+    "nationalize": "GFX_idea_PER_iranian_oil_company",
+    "consortium": "GFX_idea_generic_foreign_capital",
+}
 
 # token, owner pm, from, cost, idea, modifiers, title
 POLICIES = [
@@ -308,7 +320,7 @@ def idea_block(idea, picture, mods):
 def emit_ideas():
     out = ["ideas = {", "", "\tcountry = {", ""]
     for token, name, start, cost, mods, desc in PMS:
-        out.append(idea_block(f"PER_pm_{token}", f"GFX_portrait_PER_gov_{token}_small", mods))
+        out.append(idea_block(f"PER_pm_{token}", f"GFX_idea_PER_gov_{token}", mods))
     for ministry, title, icon, candidates in MINISTRIES:
         for token, name, start, cost, mods, desc in candidates:
             out.append(idea_block(f"PER_min_{ministry}_{token}",
@@ -316,9 +328,9 @@ def emit_ideas():
     for token, name, idea, picture, mods, desc in PRINCES:
         out.append(idea_block(idea, picture, mods))
     for token, owner, date, cost, idea, mods, title in POLICIES:
-        out.append(idea_block(idea, "PLACEHOLDER_idea_icon", mods))
+        out.append(idea_block(idea, POLICY_ICONS[token], mods))
     out.append(idea_block("PER_abdication_crisis",
-                          "GFX_decision_generic_political_rally",
+                          "GFX_idea_generic_king_handled",
                           {"stability_factor": -0.10, "political_power_factor": -0.10}))
     out += ["\t}", "}", ""]
     return "\n".join(out)
@@ -337,9 +349,16 @@ def emit_scripted_effects():
     return "\n\n".join(blocks) + "\n"
 
 
-def decision(ident, icon, cost, available, effect, tooltip=None):
-    lines = [f"\t{ident} = {{", f"\t\ticon = {icon}", f"\t\tcost = {cost}",
-             "\t\tfire_only_once = yes", "", "\t\tavailable = {"]
+def decision(ident, icon, cost, available, effect, tooltip=None, visible=None,
+             once=True, cooldown=None):
+    lines = [f"\t{ident} = {{", f"\t\ticon = {icon}", f"\t\tcost = {cost}"]
+    if once:
+        lines.append("\t\tfire_only_once = yes")
+    if cooldown:
+        lines.append(f"\t\tdays_re_enable = {cooldown}")
+    if visible:
+        lines += ["", "\t\tvisible = {"] + [f"\t\t\t{line}" for line in visible] + ["\t\t}"]
+    lines += ["", "\t\tavailable = {"]
     lines += [f"\t\t\t{line}" for line in available]
     lines += ["\t\t}", "", "\t\tcomplete_effect = {"]
     lines += [f"\t\t\t{line}" for line in effect]
@@ -356,73 +375,86 @@ def category(ident, picture, decisions):
     return "\n".join([f"{ident} = {{", ""] + decisions + ["}", ""])
 
 
+def era(start):
+    """Hide people from the menu until a year before they historically rose."""
+    year, month, day = (int(x) for x in start.split("."))
+    return f"date > {year - 1}.{month}.{day}" if year > 1936 else "always = yes"
+
+
 def emit_decisions():
     pm_decisions = []
     for token, name, start, cost, mods, desc in PMS:
         pm_decisions.append(decision(
             f"PER_appoint_pm_{token}", "GFX_decision_generic_political_address", cost,
-            [f"date > {start}", f"NOT = {{ has_idea = PER_pm_{token} }}"],
-            ["PER_clear_pm = yes", f"add_ideas = PER_pm_{token}"]))
+            [f"date > {start}", "NOT = { has_country_flag = PER_cabinet_reshuffle_cooldown }"],
+            ["PER_clear_pm = yes", f"add_ideas = PER_pm_{token}",
+             "set_country_flag = { flag = PER_cabinet_reshuffle_cooldown days = 180 value = 1 }"],
+            visible=[era(start), f"NOT = {{ has_idea = PER_pm_{token} }}"], once=False))
 
     cabinet_decisions = []
     for ministry, title, icon, candidates in MINISTRIES:
         for token, name, start, cost, mods, desc in candidates:
             cabinet_decisions.append(decision(
                 f"PER_appoint_{ministry}_{token}", icon, cost,
-                [f"date > {start}", f"NOT = {{ has_idea = PER_min_{ministry}_{token} }}"],
+                [f"date > {start}"],
                 [f"PER_clear_cabinet_{ministry} = yes",
-                 f"add_ideas = PER_min_{ministry}_{token}"]))
+                 f"add_ideas = PER_min_{ministry}_{token}"],
+                visible=[era(start), f"NOT = {{ has_idea = PER_min_{ministry}_{token} }}"],
+                once=False, cooldown=90))
 
     monarchy = []
     for token, name, idea, picture, mods, desc in PRINCES:
         monarchy.append(decision(
             f"PER_designate_crown_prince_{token}", "GFX_decision_generic_political_address", 50,
-            [f"NOT = {{ has_idea = {idea} }}"],
-            ["PER_clear_crown_prince = yes", f"add_ideas = {idea}"]))
+            ["has_stability > 0.3"],
+            ["PER_clear_crown_prince = yes", f"add_ideas = {idea}", "add_stability = -0.03"],
+            visible=["NOT = { has_country_flag = PER_reza_abdicated }", f"NOT = {{ has_idea = {idea} }}"],
+            once=False, cooldown=365))
     monarchy.append(decision(
         "PER_amend_article_37", "GFX_decision_generic_political_discourse", 50,
-        ["date > 1938.11.1", "NOT = { has_country_flag = PER_article_37_amended }"],
+        ["date > 1938.11.1"],
         ["set_country_flag = PER_article_37_amended", "add_political_power = 20",
-         "add_stability = 0.02"]))
+         "add_stability = 0.02"],
+        visible=["date > 1938.1.1", "has_idea = PER_crown_prince_mohammad_reza"]))
     monarchy.append(decision(
         "PER_royal_marriage_fawzia", "GFX_decision_generic_political_address", 50,
-        ["date > 1939.3.1", "has_country_flag = PER_article_37_amended",
-         "NOT = { has_country_flag = PER_fawzia_married }"],
+        ["date > 1939.3.1", "has_country_flag = PER_article_37_amended"],
         ["set_country_flag = PER_fawzia_married", "add_stability = 0.03",
-         "add_political_power = 25"]))
+         "add_political_power = 25", "PER_fire_news_6 = yes"],
+        visible=["has_country_flag = PER_article_37_amended"]))
     monarchy.append(decision(
         "PER_abdicate_reza_shah", "GFX_decision_generic_political_rally", 150,
         ["date > 1936.6.1",
          "has_stability > 0.4",
-         "has_idea = PER_crown_prince_mohammad_reza",
-         "NOT = { has_country_flag = PER_reza_abdicated }"],
+         "has_idea = PER_crown_prince_mohammad_reza"],
         ["set_country_flag = PER_reza_abdicated",
          "PER_clear_crown_prince = yes",
          "retire_country_leader = yes",
          "promote_character = { character = PER_mohammed_reza_pahlavi ideology = despotism }",
-         "add_timed_idea = { idea = PER_abdication_crisis days = 180 }"],
-        tooltip="PER_abdicate_reza_shah_tt"))
+         "add_timed_idea = { idea = PER_abdication_crisis days = 180 }",
+         "PER_fire_news_20 = yes"],
+        tooltip="PER_abdicate_reza_shah_tt",
+        visible=["NOT = { has_country_flag = PER_reza_abdicated }"]))
 
     policies = []
     for token, owner, date, cost, idea, mods, title in POLICIES:
         effect = [f"add_ideas = {idea}"]
+        news = {"saadabad": 3, "railway": 5}
+        if token in news:
+            effect.append(f"PER_fire_news_{news[token]} = yes")
         if token == "nationalize":
             effect += ["remove_ideas = PER_anglo_iranian_oil_ns",
-                       "413 = { add_resource = { type = oil amount = 10 } }"]
+                       "413 = { add_resource = { type = oil amount = 10 } }",
+                       "PER_fire_news_22 = yes"]
         policies.append(decision(
             f"PER_enact_{token}", "GFX_decision_generic_political_discourse", cost,
-            [f"has_idea = PER_pm_{owner}", f"date > {date}",
-             f"NOT = {{ has_idea = {idea} }}"], effect))
+            [f"date > {date}"], effect,
+            visible=[f"has_idea = PER_pm_{owner}"]))
 
     return "\n".join([
-        category("PER_premiership_category", "GFX_decision_cat_picture_chi_political_support",
-                 pm_decisions),
-        category("PER_cabinet_category", "GFX_decision_cat_picture_generic_border_conflicts",
-                 cabinet_decisions),
-        category("PER_monarchy_category", "GFX_decision_cat_picture_chi_political_support",
-                 monarchy),
-        category("PER_premiership_policies_category",
-                 "GFX_decision_cat_picture_seize_gold_reserves", policies),
+        category("PER_government_category", "", policies + pm_decisions),
+        category("PER_cabinet_category", "", cabinet_decisions),
+        category("PER_crown_category", "", monarchy),
     ])
 
 
@@ -444,6 +476,11 @@ def emit_gfx():
             f'  texturefile = "gfx/interface/ideas/portrait_PER_gov_{token}_small.dds"',
             " }",
             "",
+            " spriteType = {",
+            f'  name = "GFX_idea_PER_gov_{token}"',
+            f'  texturefile = "gfx/interface/ideas/portrait_PER_gov_{token}_small.dds"',
+            " }",
+            "",
         ]
     lines += ["}", ""]
     return "\n".join(lines)
@@ -454,11 +491,6 @@ PM_NAMES = {p[0]: p[1] for p in PMS}
 
 def emit_loc():
     lines = ["\ufeffl_english:", ""]
-    for cat, title in (("PER_premiership_category", "The Premiership"),
-                       ("PER_cabinet_category", "The Cabinet"),
-                       ("PER_monarchy_category", "The Monarchy"),
-                       ("PER_premiership_policies_category", "Premier's Policies")):
-        lines.append(f' {cat}: "{title}"')
     lines.append("")
     for token, name, start, cost, mods, desc in PMS:
         lines += [f' PER_pm_{token}: "{name}"', f' PER_pm_{token}_desc: "{desc}"',

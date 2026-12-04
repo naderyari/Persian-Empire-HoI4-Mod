@@ -1,0 +1,17 @@
+﻿l_english:
+
+ PER_crown_category: "The Peacock Throne"
+ PER_crown_category_desc: "The Shah reigns and rules. Under the Supplementary Fundamental Law the crown passes to the eldest son of Iranian mother, and the heir must be confirmed before the Majles."
+
+ PER_government_category: "Government of [PER.GetName]"
+ PER_government_category_desc: "The Prime Minister is appointed by the Shah and must win a vote of confidence in the Majles. Each premier can carry out his own programme. A new premier can be appointed once every six months."
+
+ PER_cabinet_category: "The Council of Ministers"
+ PER_cabinet_category_desc: "Ministers answer to the Prime Minister and to the Majles. Each ministry can be given a new minister once every three months."
+
+ PER_armed_forces_category: "Imperial Armed Forces"
+ PER_armed_forces_category_desc: "The army, the air force and the navy created by Reza Shah. Projects appear as their time comes."
+
+ PER_economy_category: "Oil, Mines and Administration"
+ PER_economy_category_desc: "Develop the oil fields of Khuzestan, open the mines of the plateau and reform the administration of the provinces. New projects become available as technology improves."
+

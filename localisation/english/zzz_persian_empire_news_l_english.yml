@@ -1,0 +1,72 @@
+﻿l_english:
+
+ PER_news.1.t: "Iran Bans the Veil"
+ PER_news.1.d: "TEHRAN, 8 January 1936 - At the graduation ceremony of the Teachers' Training College, Queen Tadj ol-Molouk and the princesses Shams and Ashraf appeared in public unveiled. By the Shah's decree of 17 Dey, the chador and the veil are now banned in schools, offices and public places. Police have been ordered to enforce the law. Mosques in Mashhad, Tabriz and Qom report deep discontent among the clergy and the bazaar."
+ PER_news.1.a: "A step toward a modern Iran."
+ PER_news.1.b: "The Shah follows the path of Ankara."
+
+ PER_news.2.t: "Veresk Bridge Completed"
+ PER_news.2.d: "MAZANDARAN, December 1936 - Engineers have completed the Veresk Bridge, which carries the Trans-Iranian Railway across a gorge 110 metres deep in the Alborz. The line from the Caspian to Tehran is now open. The railway has been built without a single foreign loan, paid for by the state monopolies on sugar and tea."
+ PER_news.2.a: "A triumph of Iranian will."
+ PER_news.2.b: "Remarkable engineering in the mountains of Persia."
+
+ PER_news.3.t: "Saadabad Pact Signed in Tehran"
+ PER_news.3.d: "TEHRAN, 8 July 1937 - The foreign ministers of Iran, Turkey, Iraq and Afghanistan today signed a treaty of non-aggression at the Saadabad Palace. The four nations pledge to respect their common borders, to consult on matters of mutual interest and to refrain from interference in each other's affairs. Observers see the pact as a Middle Eastern answer to the uncertainty in Europe."
+ PER_news.3.a: "Our borders are secure."
+ PER_news.3.b: "A new bloc in the Middle East."
+
+ PER_news.4.t: "Iran Abolishes its Ancient Provinces"
+ PER_news.4.d: "TEHRAN, 7 November 1937 - The Majles has passed the Law on the Divisions of the Country. The old ayalats and velayats, some of them older than the Safavid dynasty, are abolished. Iran will be governed through numbered ostans and counties whose governors answer directly to the Ministry of the Interior."
+ PER_news.4.a: "Iran is one nation."
+ PER_news.4.b: "Tehran tightens its grip on the provinces."
+
+ PER_news.5.t: "Trans-Iranian Railway Opened"
+ PER_news.5.d: "BANDAR SHAH, 26 August 1938 - In the presence of the Shah, the last rail was laid today on the Trans-Iranian Railway. The line runs 1,394 kilometres from Bandar Shah on the Caspian to Bandar Shahpur on the Persian Gulf, through 224 tunnels and over 4,100 bridges. The Shah has called it the greatest work of his reign."
+ PER_news.5.a: "From the Caspian to the Gulf!"
+ PER_news.5.b: "A strategic artery across Persia."
+
+ PER_news.6.t: "Royal Wedding in Cairo"
+ PER_news.6.d: "CAIRO, 15 March 1939 - Crown Prince Mohammad Reza Pahlavi of Iran was married today to Princess Fawzia, sister of King Farouk of Egypt, at the Abdeen Palace. The Majles amended Article 37 of the Supplementary Fundamental Law so that the princess could be declared Iranian and the mother of a future heir."
+ PER_news.6.a: "Long live the Crown Prince!"
+ PER_news.6.b: "Cairo and Tehran united by marriage."
+
+ PER_news.7.t: "Iran Declares Neutrality"
+ PER_news.7.d: "TEHRAN, September 1939 - The Iranian government has declared its strict neutrality in the war that has broken out in Europe. The Shah's government will continue to trade with all nations, but will not permit belligerents to use Iranian territory. Some 2,000 German technicians remain in the country."
+ PER_news.7.a: "We will stay out of this war."
+ PER_news.7.b: "Neutral Persia sits between the Empires."
+
+ PER_news.8.t: "Allied Armies Invade Iran"
+ PER_news.8.d: "TEHRAN, 25 August 1941 - At dawn, British forces attacked Abadan and Khorramshahr from Iraq while the Red Army crossed the Aras river into Azerbaijan. The sloop Palang was sunk at her moorings in Abadan and Admiral Bayandor was killed at Khorramshahr. The Iranian government, which had refused to expel the German community, has appealed in vain to President Roosevelt."
+ PER_news.8.a: "We will defend every province!"
+ PER_news.8.b: "The Persian corridor is opened by force."
+
+ PER_news.20.t: "The Shah Abdicates"
+ PER_news.20.d: "TEHRAN - Reza Shah Pahlavi has abdicated in favour of his son. Mohammad Reza Pahlavi has taken the oath before the Majles as Shah of Iran. The new sovereign has promised to respect the Constitution and the rights of the Majles. His father is expected to leave the country."
+ PER_news.20.a: "Long live the Shah!"
+ PER_news.20.b: "A new Shah in Tehran."
+
+ PER_news.21.t: "The Majles Passes the Universal Conscription Law"
+ PER_news.21.d: "TEHRAN - The Majles has amended the conscription law. Every Iranian man of twenty-one will now serve two years under the colours, and the exemptions that protected the tribes and the sons of notables are abolished."
+ PER_news.21.a: "Every Iranian a soldier."
+ PER_news.21.b: "Persia arms itself."
+
+ PER_news.22.t: "Iran Nationalises its Oil"
+ PER_news.22.d: "TEHRAN - The Majles has voted to nationalise the oil industry. The government has taken over the installations of the Anglo-Iranian Oil Company at Abadan and Masjed Soleyman, and the British managers have been ordered to leave the country. London has protested in the strongest terms."
+ PER_news.22.a: "The oil is ours!"
+ PER_news.22.b: "A blow to British interests in the Gulf."
+
+ PER_news.23.t: "Iran Begins Production at Aghajari"
+ PER_news.23.d: "KHUZESTAN - The new oil field of Aghajari has begun production. Engineers expect it to become one of the richest fields in the Middle East."
+ PER_news.23.a: "Wealth for the nation."
+ PER_news.23.b: "Persian oil production rises."
+
+ PER_news.50.t: "Elections to the Majles"
+ PER_news.50.d: "TEHRAN - Elections to the [?PER.PER_majles_term]th Majles have been held in every province. The new house has 136 deputies: [?PER.PER_seats_court] Court Loyalists, [?PER.PER_seats_modernist] Progressive Modernists, [?PER.PER_seats_notables] Landed Notables, [?PER.PER_seats_clergy] deputies of the Clerical Faction and [?PER.PER_seats_independent] Independents and representatives of the religious minorities."
+ PER_news.50.a: "The nation has spoken."
+ PER_news.50.b: "Persia elects a new parliament."
+
+ PER_news.51.t: "The Shah Dissolves the Majles"
+ PER_news.51.d: "TEHRAN - By royal decree the Majles has been dissolved. The Baharestan is closed and troops guard its gates. The government will rule by decree until new elections are called."
+ PER_news.51.a: "Order must come first."
+ PER_news.51.b: "Constitutional government suspended in Persia."
+

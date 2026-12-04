@@ -9,7 +9,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = professional_officer_corps_spirit
+			picture = GFX_idea_PER_qorkhaneh
 			removal_cost = -1
 			modifier = {
 				experience_gain_army = 0.05
@@ -24,7 +24,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = general_staff
+			picture = GFX_idea_generic_army_war_college
 			removal_cost = -1
 			modifier = {
 				experience_gain_army = 0.08
@@ -55,7 +55,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = generic_manpower_bonus
+			picture = GFX_idea_generic_reserve_divisions
 			removal_cost = -1
 			modifier = {
 				conscription = 0.005
@@ -70,7 +70,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = generic_air_bonus
+			picture = GFX_idea_generic_air_research
 			removal_cost = -1
 			modifier = {
 				experience_gain_air = 0.1
@@ -85,7 +85,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = best_of_the_best_naval_academy_spirit
+			picture = GFX_idea_PER_iranian_shipyards
 			removal_cost = -1
 			modifier = {
 				experience_gain_navy = 0.1
@@ -100,7 +100,7 @@ ideas = {
 			allowed_civil_war = {
 				always = yes
 			}
-			picture = PHI_philippine_naval_patrol
+			picture = GFX_idea_generic_coastal_navy
 			removal_cost = -1
 			modifier = {
 				experience_gain_navy = 0.05
