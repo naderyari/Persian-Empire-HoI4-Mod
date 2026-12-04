@@ -1,0 +1,71 @@
+﻿PER_clear_pm = {
+	remove_ideas = PER_pm_foroughi
+	remove_ideas = PER_pm_mostowfi
+	remove_ideas = PER_pm_hedayat
+	remove_ideas = PER_pm_jam
+	remove_ideas = PER_pm_matin_daftari
+	remove_ideas = PER_pm_ali_mansur
+	remove_ideas = PER_pm_soheili
+	remove_ideas = PER_pm_qavam
+	remove_ideas = PER_pm_saed
+	remove_ideas = PER_pm_bayat
+	remove_ideas = PER_pm_hakimi
+	remove_ideas = PER_pm_sadr
+	remove_ideas = PER_pm_hazhir
+	remove_ideas = PER_pm_razmara
+	remove_ideas = PER_pm_fahimi
+	remove_ideas = PER_pm_ala
+	remove_ideas = PER_pm_mosaddegh
+	remove_ideas = PER_pm_zahedi
+}
+
+PER_clear_cabinet_court = {
+	remove_ideas = PER_min_court_ala
+	remove_ideas = PER_min_court_jam
+	remove_ideas = PER_min_court_alam
+}
+
+PER_clear_cabinet_foreign = {
+	remove_ideas = PER_min_foreign_kazemi
+	remove_ideas = PER_min_foreign_rais
+	remove_ideas = PER_min_foreign_soheili
+}
+
+PER_clear_cabinet_interior = {
+	remove_ideas = PER_min_interior_jam
+	remove_ideas = PER_min_interior_forouhar
+	remove_ideas = PER_min_interior_hazhir
+}
+
+PER_clear_cabinet_finance = {
+	remove_ideas = PER_min_finance_davar
+	remove_ideas = PER_min_finance_badr
+	remove_ideas = PER_min_finance_forouhar
+}
+
+PER_clear_cabinet_war = {
+	remove_ideas = PER_min_war_amir_ahmadi
+	remove_ideas = PER_min_war_afkhami
+	remove_ideas = PER_min_war_razmara
+}
+
+PER_clear_cabinet_justice = {
+	remove_ideas = PER_min_justice_sadr
+	remove_ideas = PER_min_justice_matin_daftari
+}
+
+PER_clear_cabinet_education = {
+	remove_ideas = PER_min_education_hekmat
+	remove_ideas = PER_min_education_sadiq
+}
+
+PER_clear_cabinet_public_works = {
+	remove_ideas = PER_min_public_works_buzarjomehri
+	remove_ideas = PER_min_public_works_foroughi
+}
+
+PER_clear_crown_prince = {
+	remove_ideas = PER_crown_prince_mohammad_reza
+	remove_ideas = PER_crown_prince_ali_reza
+	remove_ideas = PER_crown_prince_gholam_reza
+}

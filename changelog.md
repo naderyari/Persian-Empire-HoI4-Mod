@@ -1,3 +1,14 @@
+# 0.0.5
+
+### Government
+
+- Add the Premiership: 18 prime ministers from 1304 to 1332 (1925–1953), each with a portrait, buffs and drawbacks
+- Add a starting premier (Mahmoud Jam) and cabinet through the country history file
+- Add the Cabinet: eight ministries (Court, Foreign, Interior, Finance, War, Justice, Education, Public Works) with 21 ministers
+- Add the Monarchy system: crown prince selection, the Article 37 amendment, the Fawzia marriage and abdication in favour of Mohammad Reza
+- Add premier policy decisions: University endowment, Saadabad Pact, railway completion, German trade, Soviet oil concession, AIOC negotiation, army modernisation, oil nationalisation and the consortium
+- Add `tools/build_government.py` for portraits, ideas, decisions and localisation, and `tools/check_mod.py` for static validation
+
 # 0.0.4
 
 ### Oil, Mines and Administration
