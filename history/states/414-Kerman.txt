@@ -1,24 +1,36 @@
-
+﻿
 state={
 	id=414
 	name="STATE_414"
-	manpower = 486013
-	
-	state_category = wasteland
+	manpower = 660000
+	resources={
+		steel=6
+		chromium=2
+	}
+	state_category = rural
 
 	history={
 		owner = PER
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
+			7982 = {
+				naval_base = 2
+			}
 		}
 		victory_points = {
-			10913 1 
+			10913 3
+		}
+		victory_points = {
+			7982 2
+		}
+		victory_points = {
+			12809 1
 		}
 		add_core_of = PER
 	}
 
 	provinces={
-		1986 10913 11249 12809 
+		1986 7982 10913 11249 12809 12780 12863
 	}
 
 	local_supplies=0.0 

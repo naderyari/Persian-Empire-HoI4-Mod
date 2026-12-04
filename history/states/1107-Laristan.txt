@@ -1,0 +1,27 @@
+﻿
+state={
+	id=1107
+	name="STATE_1107"
+	manpower = 290000
+	state_category = pastoral
+
+	history={
+		owner = PER
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			4959 1
+		}
+		victory_points = {
+			13312 1
+		}
+		add_core_of = PER
+	}
+
+	provinces={
+		4959 13312
+	}
+
+	local_supplies=0.0 
+}

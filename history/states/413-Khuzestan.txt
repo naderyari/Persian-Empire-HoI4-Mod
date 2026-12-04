@@ -1,32 +1,33 @@
-
+﻿
 state={
 	id=413
 	name="STATE_413"
-	manpower = 797356
+	manpower = 620000
 	resources={
-		oil=28 # was: 42
+		oil=34
 	}
-	
-	state_category = rural
-	
+	state_category = town
 
 	history={
 		owner = PER
 		buildings = {
-			infrastructure = 5
-			air_base = 2
+			infrastructure = 3
+			industrial_complex = 1
 			5005 = {
 				naval_base = 2
 			}
 		}
 		victory_points = {
-			7953 5 
+			7953 3
+		}
+		victory_points = {
+			5005 2
 		}
 		add_core_of = PER
 	}
 
 	provinces={
-		1922 5005 5089 7953 
+		1922 5005 5089 7953
 	}
 
 	local_supplies=0.0 

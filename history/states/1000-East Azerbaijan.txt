@@ -1,0 +1,28 @@
+﻿
+state={
+	id=1000
+	name="STATE_1000"
+	manpower = 1350000
+	state_category = large_city
+
+	history={
+		owner = PER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		victory_points = {
+			1896 4
+		}
+		victory_points = {
+			4825 1
+		}
+		add_core_of = PER
+	}
+
+	provinces={
+		1896 4825 4755 12793 12861
+	}
+
+	local_supplies=0.0 
+}

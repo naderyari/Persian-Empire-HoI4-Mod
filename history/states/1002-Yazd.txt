@@ -1,12 +1,9 @@
-
+﻿
 state={
 	id=1002
-	name="STATE_1002" # Yazd
-	manpower = 221318
-	resources={
-	}
+	name="STATE_1002"
+	manpower = 330000
 	state_category = rural
-	
 
 	history={
 		owner = PER
@@ -14,13 +11,13 @@ state={
 			infrastructure = 1
 		}
 		victory_points = {
-			8031 25 #Yazd
+			8031 2
 		}
 		add_core_of = PER
 	}
 
 	provinces={
-		8031 1963 10828
+		1963 8031 10828
 	}
 
 	local_supplies=0.0 
