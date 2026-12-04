@@ -1,4 +1,4 @@
-version="0.0.1"
+version="0.0.2"
 tags={
 	"National Focuses"
 	"Military"
@@ -7,4 +7,4 @@ tags={
 	"Technologies"
 }
 name="PersianEmpire"
-supported_version="1.10.4"
+supported_version="1.20.*"
