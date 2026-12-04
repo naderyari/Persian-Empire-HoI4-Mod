@@ -1,0 +1,1019 @@
+﻿ideas = {
+
+	country = {
+
+		PER_pm_foroughi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_foroughi_small
+
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.03
+				political_power_factor = 0.05
+				stability_factor = 0.02
+				army_defence_factor = -0.02
+			}
+		}
+
+		PER_pm_mostowfi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_mostowfi_small
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.03
+				political_power_factor = -0.03
+				stability_factor = 0.03
+			}
+		}
+
+		PER_pm_hedayat = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_hedayat_small
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				stability_factor = 0.05
+				research_speed_factor = -0.02
+			}
+		}
+
+		PER_pm_jam = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_jam_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.04
+				war_support_factor = -0.05
+				local_resources_factor = -0.02
+			}
+		}
+
+		PER_pm_matin_daftari = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_matin_daftari_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				research_speed_factor = 0.03
+				stability_factor = -0.02
+			}
+		}
+
+		PER_pm_ali_mansur = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_ali_mansur_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.03
+				production_speed_buildings_factor = -0.02
+			}
+		}
+
+		PER_pm_soheili = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_soheili_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = 0.02
+				research_speed_factor = 0.01
+			}
+		}
+
+		PER_pm_qavam = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_qavam_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.03
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		PER_pm_saed = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_saed_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = -0.02
+			}
+		}
+
+		PER_pm_bayat = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_bayat_small
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.02
+				research_speed_factor = -0.03
+				stability_factor = 0.02
+			}
+		}
+
+		PER_pm_hakimi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_hakimi_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				research_speed_factor = 0.02
+			}
+		}
+
+		PER_pm_sadr = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_sadr_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.02
+				political_power_factor = -0.03
+			}
+		}
+
+		PER_pm_hazhir = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_hazhir_small
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.03
+				stability_factor = -0.03
+			}
+		}
+
+		PER_pm_razmara = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_razmara_small
+
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				war_support_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+
+		PER_pm_fahimi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_fahimi_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = 0.02
+			}
+		}
+
+		PER_pm_ala = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_ala_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = 0.02
+				research_speed_factor = 0.01
+			}
+		}
+
+		PER_pm_mosaddegh = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_mosaddegh_small
+
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.1
+				political_power_factor = 0.05
+				stability_factor = -0.05
+				industrial_capacity_factory = -0.02
+			}
+		}
+
+		PER_pm_zahedi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_zahedi_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				army_attack_factor = 0.03
+				political_power_factor = -0.05
+				research_speed_factor = -0.03
+			}
+		}
+
+		PER_min_court_ala = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_ala_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = 0.02
+			}
+		}
+
+		PER_min_court_jam = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_jam_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = 0.02
+			}
+		}
+
+		PER_min_court_alam = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_alam_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+
+		PER_min_foreign_kazemi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_kazemi_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = 0.01
+			}
+		}
+
+		PER_min_foreign_rais = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_idea_generic_political_advisor_arab_3
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.04
+			}
+		}
+
+		PER_min_foreign_soheili = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_soheili_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.04
+				stability_factor = 0.02
+			}
+		}
+
+		PER_min_interior_jam = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_jam_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.04
+				political_power_factor = -0.02
+			}
+		}
+
+		PER_min_interior_forouhar = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_forouhar_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				production_speed_buildings_factor = 0.02
+			}
+		}
+
+		PER_min_interior_hazhir = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_hazhir_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.02
+				political_power_factor = 0.02
+			}
+		}
+
+		PER_min_finance_davar = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_davar_small
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.06
+				research_speed_factor = 0.03
+				stability_factor = -0.03
+			}
+		}
+
+		PER_min_finance_badr = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_badr_small
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.03
+				political_power_factor = 0.02
+			}
+		}
+
+		PER_min_finance_forouhar = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_forouhar_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.04
+				consumer_goods_factor = -0.02
+			}
+		}
+
+		PER_min_war_amir_ahmadi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_amir_ahmadi_small
+
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = 0.03
+				war_support_factor = 0.03
+			}
+		}
+
+		PER_min_war_afkhami = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_idea_generic_political_advisor_arab_3
+
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.03
+				army_defence_factor = 0.02
+			}
+		}
+
+		PER_min_war_razmara = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_razmara_small
+
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				political_power_factor = -0.03
+			}
+		}
+
+		PER_min_justice_sadr = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_sadr_small
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+			}
+		}
+
+		PER_min_justice_matin_daftari = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_matin_daftari_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.03
+				research_speed_factor = 0.02
+			}
+		}
+
+		PER_min_education_hekmat = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_hekmat_small
+
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.04
+				stability_factor = 0.01
+			}
+		}
+
+		PER_min_education_sadiq = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_sadiq_small
+
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.03
+				political_power_factor = 0.02
+			}
+		}
+
+		PER_min_public_works_buzarjomehri = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_idea_generic_political_advisor_arab_3
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+		PER_min_public_works_foroughi = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_foroughi_small
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.03
+				research_speed_factor = 0.02
+			}
+		}
+
+		PER_crown_prince_mohammad_reza = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_portrait_PER_gov_mohammad_reza_small
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.02
+				research_speed_factor = 0.02
+			}
+		}
+
+		PER_crown_prince_ali_reza = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_idea_generic_political_advisor_arab_2
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				army_defence_factor = 0.02
+				research_speed_factor = -0.01
+			}
+		}
+
+		PER_crown_prince_gholam_reza = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_idea_generic_political_advisor_arab_1
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.02
+				war_support_factor = 0.02
+				stability_factor = -0.02
+			}
+		}
+
+		PER_policy_university_endowment = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.04
+				political_power_factor = 0.02
+			}
+		}
+
+		PER_policy_saadabad_pact = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = 0.03
+			}
+		}
+
+		PER_policy_trans_iranian_railway = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				local_resources_factor = 0.03
+			}
+		}
+
+		PER_policy_german_trade = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.03
+				industrial_capacity_factory = 0.03
+			}
+		}
+
+		PER_policy_soviet_oil = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				industrial_capacity_factory = 0.04
+				stability_factor = -0.05
+			}
+		}
+
+		PER_policy_aioc_negotiation = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.03
+				local_resources_factor = 0.05
+			}
+		}
+
+		PER_policy_army_modernization = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				research_speed_factor = 0.02
+			}
+		}
+
+		PER_policy_nationalize_oil = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.08
+				local_resources_factor = 0.1
+				stability_factor = -0.08
+			}
+		}
+
+		PER_policy_oil_consortium = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = PLACEHOLDER_idea_icon
+
+			removal_cost = -1
+
+			modifier = {
+				local_resources_factor = 0.05
+				political_power_factor = 0.05
+				stability_factor = 0.03
+			}
+		}
+
+		PER_abdication_crisis = {
+			allowed = {
+				original_tag = PER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GFX_decision_generic_political_rally
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.1
+				political_power_factor = -0.1
+			}
+		}
+
+	}
+}
