@@ -354,6 +354,27 @@ set_popularities = {
 }
 
 ##########################################
+### PERSIAN EMPIRE MOD: COMMANDERS
+##########################################
+
+recruit_character = PER_amanollah_jahanbani
+recruit_character = PER_mohammad_shahbakhti
+recruit_character = PER_morteza_yazdanpanah
+recruit_character = PER_mohammad_nakhjavan
+recruit_character = PER_farajollah_aghevli
+recruit_character = PER_abdollah_hedayat
+recruit_character = PER_abdolhossein_hejazi
+recruit_character = PER_ezzatollah_zarghami
+recruit_character = PER_ali_riazi
+recruit_character = PER_habibollah_shaybani
+recruit_character = PER_karim_buzarjomehri_general
+recruit_character = PER_ahmad_khosravani
+recruit_character = PER_hedayatollah_gilanshah
+recruit_character = PER_nasrollah_naqdi
+recruit_character = PER_gholamhossein_bayandor
+recruit_character = PER_yadollah_bayandor
+
+##########################################
 ### PERSIAN EMPIRE MOD: STARTING GOVERNMENT
 ##########################################
 

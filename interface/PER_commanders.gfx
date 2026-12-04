@@ -1,0 +1,93 @@
+﻿spriteTypes = {
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_aghevli"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_aghevli.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_aghevli_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_aghevli_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_gilanshah"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_gilanshah.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_gilanshah_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_gilanshah_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_hedayat_a"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_hedayat_a.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_hedayat_a_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_hedayat_a_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_hejazi"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_hejazi.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_hejazi_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_hejazi_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_jahanbani"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_jahanbani.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_jahanbani_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_jahanbani_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_khosravani"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_khosravani.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_khosravani_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_khosravani_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_nakhjavan_m"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_nakhjavan_m.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_nakhjavan_m_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_nakhjavan_m_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_shahbakhti"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_shahbakhti.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_shahbakhti_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_shahbakhti_small.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_yazdanpanah"
+  texturefile = "gfx/leaders/PER/portrait_PER_cmd_yazdanpanah.dds"
+ }
+
+ spriteType = {
+  name = "GFX_portrait_PER_cmd_yazdanpanah_small"
+  texturefile = "gfx/interface/ideas/portrait_PER_cmd_yazdanpanah_small.dds"
+ }
+
+}
