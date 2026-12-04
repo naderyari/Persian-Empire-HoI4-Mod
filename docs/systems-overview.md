@@ -1,10 +1,10 @@
-# Systems Overview
+﻿# Systems Overview
 
 ## 1. 1936 State Layout (v0.0.3)
 
 **29 states** matching the pre-1317 administrative divisions, generated from `tools/build_states.py`:
 
-- **Split from vanilla oversized states**: Mazandaran (1100), Astarabad (1101), Zanjan (1102), Ardabil (1103), Kermanshah (1104), Lorestan (1105), Bushehr (1106), Laristan (1107), Sistan (1108), Qom (1109), Kashan (1110), Arak (1111)
+- **Split from vanilla oversized states**: Mazandaran (1082), Astarabad (1083), Zanjan (1084), Ardabil (1085), Kermanshah (1086), Lorestan (1087), Bushehr (1088), Laristan (1089), Sistan (1090), Qom (1091), Kashan (1092), Arak (1093)
 - **Rebalanced**: Manpower to 1936 population estimates (~15.4M total); oil concentrated in Khuzestan (34) and Kermanshah (6); steel in Kerman/Zanjan/Isfahan; chromite in Khorasan/Baluchistan
 - **Fixed categories**: Rural/pastoral instead of wasteland for inhabited desert provinces
 - **Validation**: Province partition checked against vanilla to avoid conflicts
@@ -54,32 +54,32 @@ Two decisions in the "Imperial Administration" category:
 
 ## 4. The Premiership (v0.0.5)
 
-**18 prime ministers** from 1304 to 1332 (1925–1953), each with a portrait, decision cost, availability date and unique modifier. Appointment decisions in the "Premiership" category clear the previous premier.
+**18 prime ministers** from 1304 to 1332 (1925â€“1953), each with a portrait, decision cost, availability date and unique modifier. Appointment decisions in the "Premiership" category clear the previous premier.
 
 ### Starting premier (1936.1.1)
-- **Mahmoud Jam** (Modir ol-Molk): +5% political power, +4% stability, −5% war support, −2% resources
+- **Mahmoud Jam** (Modir ol-Molk): +5% political power, +4% stability, âˆ’5% war support, âˆ’2% resources
   - In office: a cautious courtier who keeps the Majles quiet and the oil company content
 
 ### Available from start
-- **Mohammad Ali Foroughi** (Mokhber ol-Saltaneh, 75 PP): +3% research, +5% political power, +2% stability, −2% army defence
-- **Hassan Mostowfi** (Mostowfi ol-Mamalek, 75 PP): −3% consumer goods, −3% political power, +3% stability
-- **Mehdi Qoli Hedayat** (75 PP): +5% construction, +5% stability, −2% research
+- **Mohammad Ali Foroughi** (Mokhber ol-Saltaneh, 75 PP): +3% research, +5% political power, +2% stability, âˆ’2% army defence
+- **Hassan Mostowfi** (Mostowfi ol-Mamalek, 75 PP): âˆ’3% consumer goods, âˆ’3% political power, +3% stability
+- **Mehdi Qoli Hedayat** (75 PP): +5% construction, +5% stability, âˆ’2% research
 
 ### Wartime and post-war premiers
 - **Ahmad Matin-Daftari** (1939.11, 75 PP): Germanophile lawyer
 - **Ali Mansur** (1940.6, 75 PP): Court insider during neutrality
 - **Ali Soheili** (1942.2, 75 PP): Diplomat for the occupation powers
-- **Ahmad Qavam** (Qavam ol-Saltaneh, 1942.8, 100 PP): Master negotiator, −3% stability but +10% political power
+- **Ahmad Qavam** (Qavam ol-Saltaneh, 1942.8, 100 PP): Master negotiator, âˆ’3% stability but +10% political power
 - **Mohammad Saed** (1944.3, 75 PP): Allied-backed diplomat
 - **Morteza-Qoli Bayat** (1944.11, 75 PP): Landowning politician
 - **Ebrahim Hakimi** (Hakim ol-Molk, 1945.4, 75 PP): Elder statesman
 - **Mohsen Sadr** (Sadr ol-Ashraf, 1945.6, 75 PP): Conservative judge
-- **Abdolhossein Hazhir** (1948.6, 80 PP): Technocrat, +5% construction, +3% research, −3% stability
-- **Ali Razmara** (1950.6, 100 PP): Soldier-premier, +5% army attack/defence, +5% war support, −5% political power
+- **Abdolhossein Hazhir** (1948.6, 80 PP): Technocrat, +5% construction, +3% research, âˆ’3% stability
+- **Ali Razmara** (1950.6, 100 PP): Soldier-premier, +5% army attack/defence, +5% war support, âˆ’5% political power
 - **Khalil Fahimi** (1951.3, 50 PP): Caretaker for a few days
 - **Hossein Ala** (1951.3.10, 75 PP): Court diplomat
-- **Mohammad Mosaddegh** (1951.4, 100 PP): Nationalist, +10% war support, +5% political power, −5% stability, −2% factory output
-- **Fazlollah Zahedi** (1953.8, 100 PP): Post-coup strongman, +5% stability, +3% army attack, −5% political power, −3% research
+- **Mohammad Mosaddegh** (1951.4, 100 PP): Nationalist, +10% war support, +5% political power, âˆ’5% stability, âˆ’2% factory output
+- **Fazlollah Zahedi** (1953.8, 100 PP): Post-coup strongman, +5% stability, +3% army attack, âˆ’5% political power, âˆ’3% research
 
 Each premier unlocks specific policies (see section 7).
 
@@ -100,19 +100,19 @@ Each premier unlocks specific policies (see section 7).
 - **Ali Soheili** (1942.1, 60 PP): +4% political power, +2% stability
 
 ### Minister of the Interior
-- **Mahmoud Jam** (1936.1, 50 PP): +4% stability, −2% political power
+- **Mahmoud Jam** (1936.1, 50 PP): +4% stability, âˆ’2% political power
 - **Abolqasem Forouhar** (1937.1, 50 PP): +3% stability, +2% construction
 - **Abdolhossein Hazhir** (1943.1, 60 PP): +2% stability, +2% political power
 
 ### Minister of Finance
-- **Ali Akbar Davar** (1936.1, 60 PP): +6% construction, +3% research, −3% stability (iron-willed moderniser)
+- **Ali Akbar Davar** (1936.1, 60 PP): +6% construction, +3% research, âˆ’3% stability (iron-willed moderniser)
 - **Mahmoud Badr** (1937.3, 50 PP): +3% construction, +2% political power
-- **Abolqasem Forouhar** (1942.1, 50 PP): +4% political power, −2% consumer goods
+- **Abolqasem Forouhar** (1942.1, 50 PP): +4% political power, âˆ’2% consumer goods
 
 ### Minister of War
 - **Ahmad Amir-Ahmadi** (1936.1, 50 PP): +3% army defence, +3% war support
 - **Abdolreza Afkhami** (1938.1, 50 PP): +3% army attack, +2% army defence
-- **Ali Razmara** (1943.1, 60 PP): +5% army attack/defence, −3% political power
+- **Ali Razmara** (1943.1, 60 PP): +5% army attack/defence, âˆ’3% political power
 
 ### Minister of Justice
 - **Mohsen Sadr** (1936.1, 50 PP): +3% stability
@@ -140,8 +140,8 @@ Four decisions in the "Monarchy" category:
 ### Crown Prince Selection
 Three options (50 PP each):
 - **Mohammad Reza Pahlavi** (default): +5% political power, +2% stability, +2% research
-- **Ali Reza Pahlavi**: +3% stability, +2% army defence, −1% research
-- **Gholam Reza Pahlavi**: +2% political power, +2% war support, −2% stability
+- **Ali Reza Pahlavi**: +3% stability, +2% army defence, âˆ’1% research
+- **Gholam Reza Pahlavi**: +2% political power, +2% war support, âˆ’2% stability
 
 ### Article 37 Amendment (1938.11.1, 50 PP)
 - Amends the Supplementary Fundamental Law to allow a foreign princess as mother of the crown prince
@@ -154,7 +154,7 @@ Three options (50 PP each):
 ### Abdication (1936.6.1, 150 PP)
 - Requires Mohammad Reza as crown prince and 40%+ stability
 - Reza Shah abdicates; Mohammad Reza becomes Shah
-- Grants **Abdication Crisis** timed idea (180 days): −10% stability, −10% political power
+- Grants **Abdication Crisis** timed idea (180 days): âˆ’10% stability, âˆ’10% political power
 
 ---
 
@@ -173,14 +173,14 @@ Nine policies in the "Premier's Policies" category, each gated on a specific pre
 - **Expand the German Trade Mission** (1939.12, 60 PP): +3% research, +3% factory output
 
 ### Ahmad Qavam
-- **Grant the Soviet Oil Concession** (1946.3, 80 PP): +5% political power, +4% factory output, −5% stability
+- **Grant the Soviet Oil Concession** (1946.3, 80 PP): +5% political power, +4% factory output, âˆ’5% stability
 - **Renegotiate the Anglo-Iranian Concession** (1946.10, 60 PP): +3% political power, +5% resources
 
 ### Ali Razmara
 - **Modernise the Army** (1950.7, 60 PP): +5% army attack/defence, +2% research
 
 ### Mohammad Mosaddegh
-- **Nationalise the Oil Industry** (1951.4.20, 80 PP): +8% political power, +10% resources, −8% stability
+- **Nationalise the Oil Industry** (1951.4.20, 80 PP): +8% political power, +10% resources, âˆ’8% stability
   - Also removes the Anglo-Iranian Oil national spirit and adds +10 oil to Khuzestan
 
 ### Fazlollah Zahedi
@@ -225,9 +225,9 @@ Southern Fleet at Khorramshahr: sloops *Babr* and *Palang* ("Babr Class"), gunbo
 | Yadollah Bayandor | Admiral | Gunboat flotilla |
 
 ### Decisions (`common/decisions/PER_military.txt`)
-- **Army**: Officers' College → War College, Czechoslovak rifles → tanks → Tehran Mechanized Brigade, Tehran Arsenal, Universal Conscription, Tribal Levies
-- **Air**: Flight School → Hawker Fury IIs / Shahbaz aircraft factory, Regional Airfields, Hawker Hinds, German aircraft
-- **Navy**: Naval Academy → Italian sloops, Khorramshahr expansion (dockyard), Bandar Shahpur base, Caspian Flotilla, Gulf coastal batteries
+- **Army**: Officers' College â†’ War College, Czechoslovak rifles â†’ tanks â†’ Tehran Mechanized Brigade, Tehran Arsenal, Universal Conscription, Tribal Levies
+- **Air**: Flight School â†’ Hawker Fury IIs / Shahbaz aircraft factory, Regional Airfields, Hawker Hinds, German aircraft
+- **Navy**: Naval Academy â†’ Italian sloops, Khorramshahr expansion (dockyard), Bandar Shahpur base, Caspian Flotilla, Gulf coastal batteries
 
 ---
 
@@ -242,8 +242,16 @@ Two Python generators produce the systems from data tables:
 
 ### `tools/build_government.py`
 - Generates ideas, decisions, scripted effects, sprite definitions and localisation for 18 premiers, 21 ministers, 3 princes and 9 policies
-- Converts portraits from `tools/portraits/*.jpg` to DDS (156×210 for leaders, 65×67 for ideas) with rounded alpha
+- Converts portraits from `tools/portraits/*.jpg` to DDS (156Ã—210 for leaders, 65Ã—67 for ideas) with rounded alpha
 - Run: `python tools/build_government.py`
+
+### `tools/build_map_buildings.py`
+- Re-assigns vanilla building positions (factories, ports, forts) in `map/buildings.txt` to the 1936 states
+- Run after changing the state layout: `python tools/build_map_buildings.py`
+
+### `tools/build_loadingscreens.py` and `tools/loading_tips.py`
+- Build the loading screens, main menu logo and loading tips
+- Run: `python tools/build_loadingscreens.py` and `python tools/loading_tips.py`
 
 ### `tools/check_mod.py`
 - Static validation: brace balance, duplicate IDs against vanilla, missing localisation keys, missing sprite references
@@ -255,8 +263,8 @@ Two Python generators produce the systems from data tables:
 
 All 27 government portraits sourced from Persian and English Wikipedia under public domain licences. Originals in `tools/portraits/`, converted to DDS with rounded corners by the generator.
 
-**Large portraits** (156×210 DDS): `gfx/leaders/PER/portrait_PER_gov_*.dds`  
-**Small portraits** (65×67 DDS): `gfx/interface/ideas/portrait_PER_gov_*_small.dds`  
+**Large portraits** (156Ã—210 DDS): `gfx/leaders/PER/portrait_PER_gov_*.dds`  
+**Small portraits** (65Ã—67 DDS): `gfx/interface/ideas/portrait_PER_gov_*_small.dds`  
 **Sprite definitions**: `interface/PER_portraits.gfx`
 
 Three ministers with no photo use the vanilla `GFX_idea_generic_political_advisor_arab_3`.
@@ -289,8 +297,8 @@ Filenames prefixed `zzz_` load after vanilla to avoid conflicts.
 ## Compatibility
 
 - **HOI4 version**: 1.20.*
-- **Overwrites vanilla**: 17 Iranian states (266, 410–421, 1000–1004) completely replaced
-- **New state IDs**: 1100–1111 (safe; vanilla maxes at 1081)
+- **Overwrites vanilla**: 17 Iranian states (266, 410â€“421, 1000â€“1004) completely replaced
+- **New state IDs**: 1082â€“1093 (safe; vanilla maxes at 1081)
 - **DLC dependencies**: None
 - **Namespace**: All ideas, decisions and flags prefixed `PER_`
 - **No conflicts with vanilla**: Checked by `tools/check_mod.py`

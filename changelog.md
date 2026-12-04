@@ -1,3 +1,23 @@
+# 0.0.7
+
+### Launch Fixes
+
+- Remove the UTF-8 byte order mark from all script files: the game could not parse states, ideas, decisions and sprites that started with it, which broke loading
+- Move decision category definitions to `common/decisions/categories/PER_persian_empire_categories.txt` as HOI4 1.20 requires
+- Move `custom_effect_tooltip` inside `complete_effect` in all decisions
+- Renumber the new states from 1100-1111 to 1082-1093: HOI4 needs contiguous state ids
+- Add `map/buildings.txt` with building positions re-assigned to the 1936 states, fixing ignored factories and coastal ports without port buildings
+- Keep every state inside one strategic region (Yasuj to Isfahan, the Gulf coast of Kerman to Laristan, Tabas desert to Semnan and Khorasan)
+- Fix the Babr Class variant upgrade, the pride of the fleet flag and localisation key collisions with vanilla
+- Extend `tools/check_mod.py` with encoding, decision structure, category and localisation collision checks
+
+### Presentation
+
+- Show the mod as "Persian Empire" in the launcher with a thumbnail
+- Five loading screens and main menu backgrounds from public domain photographs of Iran (1930s Tehran, the Imperial Army in 1935, a barracks in 1934, the Khaju Bridge in Isfahan, Abadan in 1941)
+- Replace the main menu logo with a "Persian Empire" logo
+- Replace the loading tips with 54 tips on the history of Iran from 1921 to 1946
+
 # 0.0.6
 
 ### Imperial Armed Forces
