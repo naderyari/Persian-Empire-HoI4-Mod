@@ -1,0 +1,331 @@
+PER_oil_and_mines_category = {
+	icon = GFX_decision_category_generic_economy
+	priority = 40
+	picture = GFX_decision_cat_picture_seize_gold_reserves
+	visible_when_empty = yes
+
+	allowed = {
+		original_tag = PER
+	}
+
+	visible = {
+		always = yes
+	}
+
+	# --- Oil ---
+
+	PER_expand_masjed_soleyman = {
+		icon = GFX_decision_generic_industry
+		cost = 40
+		fire_only_once = yes
+
+		available = {
+			date > 1936.3.1
+			has_tech = excavation1
+			413 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			413 = {
+				add_resource = {
+					type = oil
+					amount = 4
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_expand_masjed_soleyman_tt
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_naft_shah_field = {
+		icon = GFX_decision_generic_industry
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1936.6.1
+			has_tech = excavation1
+			1104 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			1104 = {
+				add_resource = {
+					type = oil
+					amount = 4
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_naft_shah_field_tt
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_abadan_refinery = {
+		icon = GFX_decision_generic_construction
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1937.1.1
+			has_tech = basic_machine_tools
+			num_of_civilian_factories > 9
+			413 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			413 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = oil
+					amount = 2
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_abadan_refinery_tt
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	PER_gachsaran_field = {
+		icon = GFX_decision_generic_industry
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1937.6.1
+			has_tech = excavation2
+			412 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			412 = {
+				add_resource = {
+					type = oil
+					amount = 8
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_gachsaran_field_tt
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	PER_aghajari_field = {
+		icon = GFX_decision_generic_industry
+		cost = 100
+		fire_only_once = yes
+
+		available = {
+			date > 1938.3.1
+			has_tech = excavation2
+			413 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			413 = {
+				add_resource = {
+					type = oil
+					amount = 10
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_aghajari_field_tt
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	# --- Metals ---
+
+	PER_kerman_iron_mines = {
+		icon = GFX_decision_generic_industry
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1937.1.1
+			has_tech = excavation1
+			414 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			414 = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_kerman_iron_mines_tt
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_bafq_mines = {
+		icon = GFX_decision_generic_industry
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			date > 1939.1.1
+			has_tech = excavation2
+			1002 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			1002 = {
+				add_resource = {
+					type = steel
+					amount = 3
+				}
+			}
+			414 = {
+				add_resource = {
+					type = steel
+					amount = 2
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_bafq_mines_tt
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_sabzevar_chromite = {
+		icon = GFX_decision_generic_industry
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1936.9.1
+			has_tech = excavation1
+			416 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			416 = {
+				add_resource = {
+					type = chromium
+					amount = 3
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_sabzevar_chromite_tt
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_angouran_mine = {
+		icon = GFX_decision_generic_industry
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			date > 1938.1.1
+			has_tech = excavation2
+			1102 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			1102 = {
+				add_resource = {
+					type = steel
+					amount = 2
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_angouran_mine_tt
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	PER_tabas_coal = {
+		icon = GFX_decision_generic_construction
+		cost = 60
+		fire_only_once = yes
+
+		available = {
+			date > 1938.6.1
+			has_tech = excavation2
+			1003 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			1003 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		custom_effect_tooltip = PER_tabas_coal_tt
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	PER_sarcheshmeh_copper = {
+		icon = GFX_decision_generic_industry
+		cost = 90
+		fire_only_once = yes
+
+		available = {
+			date > 1940.1.1
+			has_tech = excavation3
+			414 = { is_owned_and_controlled_by = ROOT }
+		}
+
+		complete_effect = {
+			414 = {
+				add_resource = {
+					type = steel
+					amount = 2
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+
+		custom_effect_tooltip = PER_sarcheshmeh_copper_tt
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

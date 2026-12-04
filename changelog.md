@@ -1,3 +1,12 @@
+# 0.0.4
+
+### Oil, Mines and Administration
+
+- Add the "Oil and Mines" decision category with 12 extraction projects gated by technology and date
+- Oil: Masjed Soleyman expansion, Naft Shah, Abadan refinery, Gachsaran (1937), Aghajari (1938)
+- Metals: Kerman iron, Bafq (1939), Sabzevar chromite, Angouran lead-zinc (1938), Tabas coal (1938), Sarcheshmeh copper (1940)
+- Add the 1317 (1937) Ten-Ostan administrative reform and provincial councils decisions with national spirits
+
 # 0.0.3
 
 ### 1936 State Layout
