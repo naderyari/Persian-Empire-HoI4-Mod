@@ -1,36 +1,31 @@
-
+﻿
 state={
 	id=411
-	name="STATE_411" # Isfahan
-	manpower = 886353
+	name="STATE_411"
+	manpower = 810000
 	resources={
-		oil=42 
-		steel=65
-		rubber=5
+		steel=2
 	}
-	state_category = large_city
-	
+	state_category = town
 
 	history={
 		owner = PER
 		buildings = {
-			infrastructure = 4
-			arms_factory = 1
-			industrial_complex = 2
-			air_base = 2
-
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
 		}
 		victory_points = {
-			2026 55 #Isfahan
+			2026 4
 		}
 		victory_points = {
-			4928 20 #Yasuj
+			12756 1
 		}
 		add_core_of = PER
 	}
 
 	provinces={
-		2026 4928 4983 5067 8074 12756 
+		2026 4983 8074 12756
 	}
 
 	local_supplies=0.0 

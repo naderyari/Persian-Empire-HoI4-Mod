@@ -1,3 +1,16 @@
+# 0.0.3
+
+### 1936 State Layout
+
+- Split the 17 vanilla Iranian states into 29 states matching the 1936 administrative divisions
+- New states: Mazandaran, Astarabad, Zanjan, Ardabil, Kermanshah, Lorestan, Bushehr, Laristan, Sistan, Qom, Kashan, Arak
+- Fix province assignments: Yasuj to Fars, Bushehr/Lar out of Fars, Kermanshah out of Kurdistan, Khorramabad out of Ilam, Arak/Qom out of Hamadan, Karaj/Zanjan/Ardabil out of Gilan, Mazandaran/Astarabad out of Tehran
+- Rebalance manpower to 1936 population estimates (national total ~15.4M instead of ~12.5M with a 3.4M Tehran)
+- Redistribute resources: oil concentrated in Khuzestan and Naft Shah, iron in Kerman/Zanjan/Isfahan, chromite in Khorasan/Baluchistan
+- Replace `wasteland` (0 building slots) with `rural`/`pastoral` for inhabited desert states
+- Add state localisation file and `tools/build_states.py` generator with province partition validation
+- Add `docs/iran-1936-audit.md`
+
 # 0.0.2
 
 ### HOI4 1.20 Compatibility

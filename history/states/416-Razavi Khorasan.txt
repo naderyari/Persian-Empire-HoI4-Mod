@@ -1,0 +1,36 @@
+﻿
+state={
+	id=416
+	name="STATE_416"
+	manpower = 1320000
+	resources={
+		steel=2
+		chromium=2
+	}
+	state_category = large_town
+
+	history={
+		owner = PER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
+		victory_points = {
+			5029 4
+		}
+		victory_points = {
+			1957 1
+		}
+		victory_points = {
+			11671 1
+		}
+		add_core_of = PER
+	}
+
+	provinces={
+		5029 1957 2000 5073 1888 10806 11671
+	}
+
+	local_supplies=0.0 
+}

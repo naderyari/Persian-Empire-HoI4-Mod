@@ -1,0 +1,24 @@
+﻿
+state={
+	id=1105
+	name="STATE_1105"
+	manpower = 430000
+	state_category = rural
+
+	history={
+		owner = PER
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			5050 2
+		}
+		add_core_of = PER
+	}
+
+	provinces={
+		5050
+	}
+
+	local_supplies=0.0 
+}
