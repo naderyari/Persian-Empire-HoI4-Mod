@@ -1,0 +1,449 @@
+characters = {
+
+	##############################
+	### ARMY: DIVISION LEADERS ###
+	##############################
+
+	# Amanollah Jahanbani (1895-1974). Qajar prince, Saint-Cyr and Russian
+	# staff academy graduate; pacified Baluchistan (1928) and Lorestan.
+	PER_amanollah_jahanbani = {
+		name = PER_amanollah_jahanbani
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_jahanbani
+				small = GFX_portrait_PER_cmd_jahanbani_small
+			}
+		}
+		field_marshal = {
+			traits = { career_officer desert_fox }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PER_amanollah_jahanbani_chief
+			ledger = army
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				army_chief_planning_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Mohammad Shahbakhti (1886-1963). Cossack veteran of the 1921 coup,
+	# long-time commander in Lorestan and Azerbaijan.
+	PER_mohammad_shahbakhti = {
+		name = PER_mohammad_shahbakhti
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_shahbakhti
+				small = GFX_portrait_PER_cmd_shahbakhti_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	# Morteza Yazdanpanah (1894-1972). Commander of the Central Division and
+	# later War Minister; one of Reza Shah's closest officers.
+	PER_morteza_yazdanpanah = {
+		name = PER_morteza_yazdanpanah
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_yazdanpanah
+				small = GFX_portrait_PER_cmd_yazdanpanah_small
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PER_morteza_yazdanpanah_hc
+			ledger = army
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Mohammad Nakhjavan (1889-1975). Russian-trained chief of staff,
+	# acting War Minister and military historian.
+	PER_mohammad_nakhjavan = {
+		name = PER_mohammad_nakhjavan
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_nakhjavan_m
+				small = GFX_portrait_PER_cmd_nakhjavan_m_small
+			}
+		}
+		corps_commander = {
+			traits = { skilled_staffer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PER_mohammad_nakhjavan_chief
+			ledger = army
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				army_chief_organizational_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Farajollah Aghevli (1888-1974). Gendarmerie officer, later head of the
+	# Army Cooperative Bank and governor.
+	PER_farajollah_aghevli = {
+		name = PER_farajollah_aghevli
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_aghevli
+				small = GFX_portrait_PER_cmd_aghevli_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+
+	# Abdollah Hedayat (1899-1968). Saint-Cyr graduate, later the first
+	# Arteshbod and Chief of the Supreme Commander's Staff.
+	PER_abdollah_hedayat = {
+		name = PER_abdollah_hedayat
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_hedayat_a
+				small = GFX_portrait_PER_cmd_hedayat_a_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		advisor = {
+			slot = theorist
+			idea_token = PER_abdollah_hedayat_theorist
+			ledger = army
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Abdolhossein Hejazi (1904-1969). Young staff officer in 1936; later
+	# commander of the Imperial Ground Forces.
+	PER_abdolhossein_hejazi = {
+		name = PER_abdolhossein_hejazi
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_hejazi
+				small = GFX_portrait_PER_cmd_hejazi_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	# Ezzatollah Zarghami (1908-2003). Gendarmerie and cavalry officer, later
+	# commander of the Ground Forces.
+	PER_ezzatollah_zarghami = {
+		name = PER_ezzatollah_zarghami
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_military_1
+				small = GFX_portrait_PER_generic_military_1_small
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+
+	# Ali Riazi (1883-1947). European-educated Gendarmerie officer, military
+	# attache in Paris, War Minister after 1941.
+	PER_ali_riazi = {
+		name = PER_ali_riazi
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_military_2
+				small = GFX_portrait_PER_generic_military_1_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	# Habibollah Shaybani (1884-1949). Saint-Cyr graduate and Gendarmerie
+	# commander; chief of staff in the 1920s.
+	PER_habibollah_shaybani = {
+		name = PER_habibollah_shaybani
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_military_2
+				small = GFX_portrait_PER_generic_military_1_small
+			}
+		}
+		corps_commander = {
+			traits = { skilled_staffer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PER_habibollah_shaybani_hc
+			ledger = army
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				army_regrouping_1
+			}
+			cost = 75
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Karim Buzarjomehri (1886-1952). Head of army transport and builder of
+	# roads; the Shah's trusted logistician.
+	PER_karim_buzarjomehri_general = {
+		name = PER_karim_buzarjomehri_general
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_military_1
+				small = GFX_portrait_PER_generic_military_1_small
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PER_karim_buzarjomehri_hc
+			ledger = army
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				army_logistics_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	#################
+	### AIR FORCE ###
+	#################
+
+	# Ahmad Khosravani (1898-1989). Saint-Cyr trained pilot; commander of
+	# the Air Force 1930-31 and 1936-41.
+	PER_ahmad_khosravani = {
+		name = PER_ahmad_khosravani
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_khosravani
+				small = GFX_portrait_PER_cmd_khosravani_small
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = PER_ahmad_khosravani_air
+			ledger = air
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				air_chief_ground_support_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Hedayatollah Gilanshah (1907-1986). Fighter pilot of the 1930s, later
+	# commander of the Air Force.
+	PER_hedayatollah_gilanshah = {
+		name = PER_hedayatollah_gilanshah
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_cmd_gilanshah
+				small = GFX_portrait_PER_cmd_gilanshah_small
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PER_hedayatollah_gilanshah_hc
+			ledger = air
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				air_air_combat_training_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	# Nasrollah Naqdi. Chief of the Air Staff, killed on the first day of
+	# the Anglo-Soviet invasion.
+	PER_nasrollah_naqdi = {
+		name = PER_nasrollah_naqdi
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_military_2
+				small = GFX_portrait_PER_generic_military_1_small
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PER_nasrollah_naqdi_hc
+			ledger = air
+			allowed = {
+				original_tag = PER
+			}
+			traits = {
+				air_pilot_training_1
+			}
+			cost = 75
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	############
+	### NAVY ###
+	############
+
+	# Gholamhossein Bayandor. Brother of Admiral Gholamali Bayandor, trained
+	# in Italy; later commander of the Navy.
+	PER_gholamhossein_bayandor = {
+		name = PER_gholamhossein_bayandor
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_navy_1
+				small = GFX_portrait_PER_generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { naval_lineage }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+
+	# Yadollah Bayandor. Naval officer and brother of the admiral; commanded
+	# the gunboat flotilla.
+	PER_yadollah_bayandor = {
+		name = PER_yadollah_bayandor
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_generic_navy_1
+				small = GFX_portrait_PER_generic_navy_1_small
+			}
+		}
+		navy_leader = {
+			traits = { naval_lineage }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+			legacy_id = -1
+		}
+	}
+}
