@@ -35,6 +35,22 @@ def check_braces():
     return errors
 
 
+def check_encoding():
+    """Script files must be UTF-8 without BOM; localisation must have a BOM."""
+    errors = []
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or ".git" in path.parts or "docs" in path.parts:
+            continue
+        head = path.read_bytes()[:3]
+        has_bom = head == b"\xef\xbb\xbf"
+        relative = path.relative_to(ROOT)
+        if path.suffix in (".txt", ".gfx", ".gui", ".mod") and has_bom:
+            errors.append(f"BOM in script file (game cannot parse it): {relative}")
+        if path.suffix == ".yml" and not has_bom:
+            errors.append(f"localisation without BOM (game ignores it): {relative}")
+    return errors
+
+
 def collect_ids(paths, block_pattern):
     ids = {}
     for path in paths:
@@ -65,7 +81,7 @@ def duplicate_ids():
 
 def loc_keys():
     keys = set()
-    for path in mod_files("localisation/english/*.yml"):
+    for path in mod_files("localisation/english/**/*.yml"):
         for line in read(path).splitlines():
             match = re.match(r'\s*([A-Za-z0-9_.]+):\d?\s*"', line)
             if match:
@@ -76,6 +92,30 @@ def loc_keys():
 def check_loc():
     keys = loc_keys()
     errors = []
+    seen = {}
+    for path in mod_files("localisation/english/**/*.yml"):
+        for line in read(path).splitlines():
+            match = re.match(r'\s*([A-Za-z0-9_.]+):\d?\s*"', line)
+            if match:
+                key = match.group(1)
+                if key in seen:
+                    errors.append(f"duplicate loc key: {key} ({seen[key]}, {path.name})")
+                seen[key] = path.name
+    vanilla_keys = set()
+    for path in game_files("localisation/english/*.yml"):
+        for line in read(path).splitlines():
+            match = re.match(r'\s*([A-Za-z0-9_.]+):\d?\s*"', line)
+            if match:
+                vanilla_keys.add(match.group(1))
+    replaced = set()
+    for path in mod_files("localisation/english/replace/*.yml"):
+        replaced.update(re.findall(r'^\s*([A-Za-z0-9_.]+):\d?\s*"', read(path), re.MULTILINE))
+    for key in sorted(set(seen) & vanilla_keys - replaced):
+        errors.append(f"loc key collides with vanilla: {key} ({seen[key]})")
+    for path in mod_files("common/decisions/categories/*.txt"):
+        for ident in re.findall(r"^(PER_[A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE):
+            if ident not in keys:
+                errors.append(f"missing loc: {ident} ({path.name})")
     for path in mod_files("common/ideas/*.txt") + mod_files("common/decisions/*.txt"):
         text = read(path)
         for ident in re.findall(r"^\t\t(PER_[A-Za-z0-9_]+)\s*=\s*\{", text, re.MULTILINE):
@@ -134,9 +174,36 @@ def check_characters():
     return errors
 
 
+DECISION_KEYS = {
+    "icon", "cost", "fire_only_once", "days_re_enable", "days_remove", "available",
+    "visible", "allowed", "complete_effect", "remove_effect", "cancel_trigger",
+    "cancel_effect", "timeout_effect", "ai_will_do", "modifier", "targets",
+    "target_trigger", "target_array", "on_map_mode", "custom_cost_trigger",
+    "custom_cost_text", "state_target", "highlight_states", "selectable_mission",
+    "is_good", "activation", "war_with_on_remove", "priority",
+}
+
+
+def check_decision_structure():
+    errors = []
+    categories = set()
+    for base in (GAME, ROOT):
+        for path in base.glob("common/decisions/categories/*.txt"):
+            categories.update(re.findall(r"^([A-Za-z0-9_]+)\s*=\s*\{", read(path), re.MULTILINE))
+    for path in mod_files("common/decisions/*.txt"):
+        text = read(path)
+        for name in re.findall(r"^([A-Za-z0-9_]+)\s*=\s*\{", text, re.MULTILINE):
+            if name not in categories:
+                errors.append(f"undeclared decision category: {name} ({path.name})")
+        for key in re.findall(r"^\t\t([A-Za-z_]+)\s*=", text, re.MULTILINE):
+            if key not in DECISION_KEYS:
+                errors.append(f"invalid key in decision: {key} ({path.name})")
+    return errors
+
+
 def main():
-    errors = (check_braces() + duplicate_ids() + check_loc() + check_sprites()
-              + check_characters())
+    errors = (check_encoding() + check_braces() + duplicate_ids() + check_loc()
+              + check_sprites() + check_characters() + check_decision_structure())
     for error in errors:
         print(error)
     print(f"{len(errors)} problems")

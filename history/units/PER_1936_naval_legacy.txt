@@ -10,7 +10,7 @@ units = {
 		task_force = {
 			name = "Persian Gulf Squadron"
 			location = 5005 # Khorramshahr
-			ship = { name = "Babr" pride_of_the_fleet = yes definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Babr Class" } } }
+			ship = { name = "Babr" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Babr Class" } } }
 			ship = { name = "Palang" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PER version_name = "Babr Class" } } }
 		}
 		task_force = {

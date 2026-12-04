@@ -1,4 +1,4 @@
-﻿capital = 266
+capital = 266
 
 oob = "PER_1936"
 if = {
@@ -361,7 +361,7 @@ create_equipment_variant = {
 	name = "Babr Class"					# Babr, Palang: 950 t sloops built by Cantiere Navale di Palermo, 1931-1932
 	type = destroyer_1
 	upgrades = {
-		ship_gun_upgrade = 1
+		ship_anti_air_upgrade = 1
 		destroyer_engine_upgrade = 1
 	}
 }

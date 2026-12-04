@@ -1,11 +1,8 @@
-﻿
+
 state={
-	id=1104
-	name="STATE_1104"
-	manpower = 580000
-	resources={
-		oil=6
-	}
+	id=1082
+	name="STATE_1082"
+	manpower = 780000
 	state_category = rural
 
 	history={
@@ -14,13 +11,16 @@ state={
 			infrastructure = 2
 		}
 		victory_points = {
-			5098 3
+			10385 2
+		}
+		victory_points = {
+			4580 1
 		}
 		add_core_of = PER
 	}
 
 	provinces={
-		5098 12773
+		4580 10385
 	}
 
 	local_supplies=0.0 

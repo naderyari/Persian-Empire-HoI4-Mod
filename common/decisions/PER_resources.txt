@@ -1,18 +1,4 @@
 PER_oil_and_mines_category = {
-	icon = GFX_decision_category_generic_economy
-	priority = 40
-	picture = GFX_decision_cat_picture_seize_gold_reserves
-	visible_when_empty = yes
-
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
-
-	# --- Oil ---
 
 	PER_expand_masjed_soleyman = {
 		icon = GFX_decision_generic_industry
@@ -32,9 +18,8 @@ PER_oil_and_mines_category = {
 					amount = 4
 				}
 			}
+			custom_effect_tooltip = PER_expand_masjed_soleyman_tt
 		}
-
-		custom_effect_tooltip = PER_expand_masjed_soleyman_tt
 
 		ai_will_do = {
 			factor = 2
@@ -49,19 +34,18 @@ PER_oil_and_mines_category = {
 		available = {
 			date > 1936.6.1
 			has_tech = excavation1
-			1104 = { is_owned_and_controlled_by = ROOT }
+			1086 = { is_owned_and_controlled_by = ROOT }
 		}
 
 		complete_effect = {
-			1104 = {
+			1086 = {
 				add_resource = {
 					type = oil
 					amount = 4
 				}
 			}
+			custom_effect_tooltip = PER_naft_shah_field_tt
 		}
-
-		custom_effect_tooltip = PER_naft_shah_field_tt
 
 		ai_will_do = {
 			factor = 2
@@ -93,9 +77,8 @@ PER_oil_and_mines_category = {
 					amount = 2
 				}
 			}
+			custom_effect_tooltip = PER_abadan_refinery_tt
 		}
-
-		custom_effect_tooltip = PER_abadan_refinery_tt
 
 		ai_will_do = {
 			factor = 3
@@ -120,9 +103,8 @@ PER_oil_and_mines_category = {
 					amount = 8
 				}
 			}
+			custom_effect_tooltip = PER_gachsaran_field_tt
 		}
-
-		custom_effect_tooltip = PER_gachsaran_field_tt
 
 		ai_will_do = {
 			factor = 3
@@ -147,16 +129,13 @@ PER_oil_and_mines_category = {
 					amount = 10
 				}
 			}
+			custom_effect_tooltip = PER_aghajari_field_tt
 		}
-
-		custom_effect_tooltip = PER_aghajari_field_tt
 
 		ai_will_do = {
 			factor = 3
 		}
 	}
-
-	# --- Metals ---
 
 	PER_kerman_iron_mines = {
 		icon = GFX_decision_generic_industry
@@ -176,9 +155,8 @@ PER_oil_and_mines_category = {
 					amount = 4
 				}
 			}
+			custom_effect_tooltip = PER_kerman_iron_mines_tt
 		}
-
-		custom_effect_tooltip = PER_kerman_iron_mines_tt
 
 		ai_will_do = {
 			factor = 2
@@ -209,9 +187,8 @@ PER_oil_and_mines_category = {
 					amount = 2
 				}
 			}
+			custom_effect_tooltip = PER_bafq_mines_tt
 		}
-
-		custom_effect_tooltip = PER_bafq_mines_tt
 
 		ai_will_do = {
 			factor = 2
@@ -236,9 +213,8 @@ PER_oil_and_mines_category = {
 					amount = 3
 				}
 			}
+			custom_effect_tooltip = PER_sabzevar_chromite_tt
 		}
-
-		custom_effect_tooltip = PER_sabzevar_chromite_tt
 
 		ai_will_do = {
 			factor = 2
@@ -253,19 +229,18 @@ PER_oil_and_mines_category = {
 		available = {
 			date > 1938.1.1
 			has_tech = excavation2
-			1102 = { is_owned_and_controlled_by = ROOT }
+			1084 = { is_owned_and_controlled_by = ROOT }
 		}
 
 		complete_effect = {
-			1102 = {
+			1084 = {
 				add_resource = {
 					type = steel
 					amount = 2
 				}
 			}
+			custom_effect_tooltip = PER_angouran_mine_tt
 		}
-
-		custom_effect_tooltip = PER_angouran_mine_tt
 
 		ai_will_do = {
 			factor = 2
@@ -292,9 +267,8 @@ PER_oil_and_mines_category = {
 					instant_build = yes
 				}
 			}
+			custom_effect_tooltip = PER_tabas_coal_tt
 		}
-
-		custom_effect_tooltip = PER_tabas_coal_tt
 
 		ai_will_do = {
 			factor = 1
@@ -320,12 +294,12 @@ PER_oil_and_mines_category = {
 				}
 				add_extra_state_shared_building_slots = 1
 			}
+			custom_effect_tooltip = PER_sarcheshmeh_copper_tt
 		}
-
-		custom_effect_tooltip = PER_sarcheshmeh_copper_tt
 
 		ai_will_do = {
 			factor = 1
 		}
 	}
 }
+

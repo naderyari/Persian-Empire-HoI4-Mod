@@ -1,4 +1,4 @@
-﻿PER_clear_pm = {
+PER_clear_pm = {
 	remove_ideas = PER_pm_foroughi
 	remove_ideas = PER_pm_mostowfi
 	remove_ideas = PER_pm_hedayat

@@ -1,16 +1,4 @@
-﻿PER_premiership_category = {
-	icon = GFX_decision_category_generic_political_actions
-	priority = 50
-	picture = GFX_decision_cat_picture_chi_political_support
-	visible_when_empty = yes
-
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
+PER_premiership_category = {
 
 	PER_appoint_pm_foroughi = {
 		icon = GFX_decision_generic_political_address
@@ -357,18 +345,6 @@
 }
 
 PER_cabinet_category = {
-	icon = GFX_decision_category_generic_political_actions
-	priority = 50
-	picture = GFX_decision_cat_picture_generic_border_conflicts
-	visible_when_empty = yes
-
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
 
 	PER_appoint_court_ala = {
 		icon = GFX_decision_generic_political_address
@@ -772,18 +748,6 @@ PER_cabinet_category = {
 }
 
 PER_monarchy_category = {
-	icon = GFX_decision_category_generic_political_actions
-	priority = 50
-	picture = GFX_decision_cat_picture_chi_political_support
-	visible_when_empty = yes
-
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
 
 	PER_designate_crown_prince_mohammad_reza = {
 		icon = GFX_decision_generic_political_address
@@ -898,9 +862,8 @@ PER_monarchy_category = {
 			retire_country_leader = yes
 			promote_character = { character = PER_mohammed_reza_pahlavi ideology = despotism }
 			add_timed_idea = { idea = PER_abdication_crisis days = 180 }
+			custom_effect_tooltip = PER_abdicate_reza_shah_tt
 		}
-
-		custom_effect_tooltip = PER_abdicate_reza_shah_tt
 
 		ai_will_do = {
 			factor = 1
@@ -909,20 +872,8 @@ PER_monarchy_category = {
 }
 
 PER_premiership_policies_category = {
-	icon = GFX_decision_category_generic_political_actions
-	priority = 50
-	picture = GFX_decision_cat_picture_seize_gold_reserves
-	visible_when_empty = yes
 
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
-
-	PER_policy_university = {
+	PER_enact_university = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 50
 		fire_only_once = yes
@@ -941,7 +892,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_saadabad = {
+	PER_enact_saadabad = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
 		fire_only_once = yes
@@ -960,7 +911,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_railway = {
+	PER_enact_railway = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
 		fire_only_once = yes
@@ -979,7 +930,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_german_trade = {
+	PER_enact_german_trade = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
 		fire_only_once = yes
@@ -998,7 +949,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_soviet_oil = {
+	PER_enact_soviet_oil = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 80
 		fire_only_once = yes
@@ -1017,7 +968,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_aioc = {
+	PER_enact_aioc = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
 		fire_only_once = yes
@@ -1036,7 +987,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_army = {
+	PER_enact_army = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
 		fire_only_once = yes
@@ -1055,7 +1006,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_nationalize = {
+	PER_enact_nationalize = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 80
 		fire_only_once = yes
@@ -1076,7 +1027,7 @@ PER_premiership_policies_category = {
 			factor = 1
 		}
 	}
-	PER_policy_consortium = {
+	PER_enact_consortium = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 60
 		fire_only_once = yes

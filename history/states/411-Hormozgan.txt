@@ -1,4 +1,4 @@
-﻿
+
 state={
 	id=411
 	name="STATE_411"
@@ -21,11 +21,14 @@ state={
 		victory_points = {
 			12756 1
 		}
+		victory_points = {
+			4928 1
+		}
 		add_core_of = PER
 	}
 
 	provinces={
-		2026 4983 8074 12756
+		2026 4983 8074 12756 4928
 	}
 
 	local_supplies=0.0 

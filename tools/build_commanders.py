@@ -28,7 +28,7 @@ def main():
         ]
     lines += ["}", ""]
     (ROOT / "interface" / "PER_commanders.gfx").write_text(
-        "\n".join(lines), encoding="utf-8-sig", newline="\n")
+        "\n".join(lines), encoding="utf-8", newline="\n")
     print(f"{len(tokens)} commander portraits written")
 
 

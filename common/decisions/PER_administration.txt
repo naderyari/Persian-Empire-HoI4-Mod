@@ -1,16 +1,4 @@
 PER_administration_category = {
-	icon = GFX_decision_category_generic_political_actions
-	priority = 45
-	picture = GFX_decision_cat_picture_chi_political_support
-	visible_when_empty = yes
-
-	allowed = {
-		original_tag = PER
-	}
-
-	visible = {
-		always = yes
-	}
 
 	PER_administrative_reform_1316 = {
 		icon = GFX_decision_generic_political_address
@@ -27,9 +15,8 @@ PER_administration_category = {
 			add_ideas = PER_ten_ostan_reform
 			add_political_power = 25
 			set_country_flag = PER_administrative_reform_1316
+			custom_effect_tooltip = PER_administrative_reform_1316_tt
 		}
-
-		custom_effect_tooltip = PER_administrative_reform_1316_tt
 
 		ai_will_do = {
 			factor = 2
@@ -49,12 +36,12 @@ PER_administration_category = {
 
 		complete_effect = {
 			add_ideas = PER_provincial_councils_idea
+			custom_effect_tooltip = PER_provincial_councils_tt
 		}
-
-		custom_effect_tooltip = PER_provincial_councils_tt
 
 		ai_will_do = {
 			factor = 1
 		}
 	}
 }
+
